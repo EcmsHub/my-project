@@ -1,0 +1,346 @@
+<title>Axiera &amp; Nouren Egypt Launch</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Sans+Arabic:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap">
+<style>
+/* Layout: single reading column with wide data tables, a phase timeline down the middle, VU-meter bars for sell-through */
+:root{
+  --bg:#f5f6f8; --surface:#ffffff; --ink:#16202c; --muted:#5a6676; --line:#dfe3ea;
+  --accent:#e2621b; --accent-soft:#fde9dc; --navy:#1f3a5f; --navy-soft:#e5ecf5;
+  --good:#1d7a4f; --warn:#a86a00;
+  --f-display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --f-body:"IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --f-ar:"IBM Plex Sans Arabic", "Segoe UI", Tahoma, sans-serif;
+  --f-mono:"IBM Plex Mono", ui-monospace, Menlo, monospace;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#10151c; --surface:#171e27; --ink:#e7ecf2; --muted:#9aa6b5; --line:#2a3440;
+  --accent:#ff8a45; --accent-soft:#3a2416; --navy:#8fb3e0; --navy-soft:#1c2a3b;
+  --good:#5cc993; --warn:#e3b04f; color-scheme:dark }}
+:root[data-theme="dark"]{
+  --bg:#10151c; --surface:#171e27; --ink:#e7ecf2; --muted:#9aa6b5; --line:#2a3440;
+  --accent:#ff8a45; --accent-soft:#3a2416; --navy:#8fb3e0; --navy-soft:#1c2a3b;
+  --good:#5cc993; --warn:#e3b04f; color-scheme:dark }
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.6}
+.wrap{max-width:1040px;margin:0 auto;padding-block:40px 80px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));display:grid;gap:56px}
+h1,h2,h3{font-family:var(--f-display);line-height:1.15;text-wrap:balance;margin:0}
+h1{font-size:clamp(2rem,5vw,3.2rem);font-weight:800;letter-spacing:-.02em}
+h2{font-size:1.75rem;font-weight:800;letter-spacing:-.01em}
+h3{font-size:1.15rem;font-weight:600}
+p{margin:0;max-width:68ch}
+.eyebrow{font-family:var(--f-mono);font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+section{display:grid;gap:20px;min-width:0}
+.lede{color:var(--muted);font-size:1.08rem}
+.ar{font-family:var(--f-ar);direction:rtl;unicode-bidi:isolate}
+.num{font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+/* header */
+header{display:grid;gap:18px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:8px}
+.stat{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:grid;gap:4px}
+.stat b{font-family:var(--f-display);font-size:1.7rem;font-weight:800}
+.stat span{color:var(--muted);font-size:.88rem}
+.stat.hot{border-color:var(--accent);background:var(--accent-soft)}
+.note{border-left:4px solid var(--warn);background:var(--surface);padding:14px 18px;border-radius:0 8px 8px 0;display:grid;gap:8px}
+.note strong{color:var(--warn)}
+/* tables */
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:10px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;font-size:.92rem;min-width:640px}
+th,td{padding:10px 12px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--muted);font-weight:600;background:var(--navy-soft)}
+td.r,th.r{text-align:right;font-family:var(--f-mono);font-variant-numeric:tabular-nums}
+tr.total td{font-weight:600;border-bottom:none;background:var(--navy-soft)}
+tr:last-child td{border-bottom:none}
+.meter{display:flex;align-items:center;gap:8px;min-width:150px}
+.meter i{display:block;height:10px;border-radius:3px;background:var(--accent)}
+.meter .track{flex:1;background:var(--line);border-radius:3px;height:10px;display:flex}
+.pill{display:inline-block;font-size:.72rem;font-weight:600;padding:2px 8px;border-radius:99px;background:var(--navy-soft);color:var(--navy);white-space:nowrap}
+.pill.a{background:var(--accent-soft);color:var(--accent)}
+/* budget bars */
+.split{display:flex;height:34px;border-radius:8px;overflow:hidden;border:1px solid var(--line)}
+.split div{display:flex;align-items:center;justify-content:center;font-size:.78rem;font-weight:600;color:#fff;white-space:nowrap;overflow:hidden}
+.legend{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:.85rem;color:var(--muted)}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;background:var(--c)}
+/* timeline */
+.phases{display:grid;gap:16px}
+.phase{display:grid;grid-template-columns:150px 1fr;gap:20px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:20px}
+.phase .when{display:grid;align-content:start;gap:6px}
+.phase .when b{font-family:var(--f-display);font-size:1.05rem}
+.phase .when span{font-family:var(--f-mono);font-size:.8rem;color:var(--muted)}
+.phase .body{display:grid;gap:12px;min-width:0}
+.phase ul{margin:0;padding-left:20px;display:grid;gap:4px}
+.kv{display:flex;flex-wrap:wrap;gap:8px}
+@media (max-width:640px){.phase{grid-template-columns:1fr;gap:10px}}
+/* grid cards */
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:18px;display:grid;gap:10px;align-content:start;min-width:0}
+.card ul{margin:0;padding-left:20px;display:grid;gap:4px}
+.hooks{display:grid;gap:10px}
+.hook{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;display:grid;gap:4px}
+.hook .ar{font-size:1.1rem;font-weight:600}
+.hook small{color:var(--muted)}
+.grid9{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;max-width:420px}
+.grid9 div{aspect-ratio:1;background:var(--navy-soft);border-radius:6px;padding:8px;font-size:.72rem;line-height:1.3;display:flex;align-items:flex-end;color:var(--navy);font-weight:600}
+.grid9 div:nth-child(odd){background:var(--accent-soft);color:var(--accent)}
+footer{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padding-top:20px}
+a{color:var(--navy)}
+</style>
+
+<div class="wrap">
+
+<header>
+  <span class="eyebrow">Egypt launch · 1 Nov 2026 to 31 Jan 2027</span>
+  <h1>Axiera &amp; Nouren: 90 days to sell 30% of stock</h1>
+  <p class="lede">A new brand, no social pages yet, 10 SKUs and 15.03M EGP of stock. This plan covers how much of each SKU to push, how much to spend, how the ads run month by month, and what content to post.</p>
+  <div class="stats">
+    <div class="stat hot"><span>Target revenue (30% of stock value)</span><b class="num">4.52M EGP</b><span>1,600 units across 10 SKUs</span></div>
+    <div class="stat"><span>Total marketing budget</span><b class="num">900,000 EGP</b><span>19.9% of target revenue</span></div>
+    <div class="stat"><span>Of which paid ads</span><b class="num">585,000 EGP</b><span>Meta, TikTok, Google</span></div>
+    <div class="stat"><span>Blended cost per order</span><b class="num">~560 EGP</b><span>All marketing ÷ 1,600 orders</span></div>
+  </div>
+</header>
+
+<div class="note">
+  <p><strong>One assumption to check.</strong> I read "Sales Price" as the price customers pay and "MKT Price" as the reference price you can show crossed out at launch (20% higher on Axiera, 40% higher on Nouren). Stock value in your file uses Sales Price, so the 30% target is 4.51M EGP.</p>
+  <p>If Sales Price is actually your cost and you sell at MKT Price, revenue on the same 1,600 units becomes 5.65M EGP but gross profit is only about 1.13M. In that case cut the budget to roughly 560k EGP (10%) by trimming awareness and influencers first, and keep the rest of the plan the same.</p>
+</div>
+
+<section>
+  <span class="eyebrow">01 · Product mix</span>
+  <h2>How much of each SKU to sell</h2>
+  <p>Not every SKU should sell the same share. Cheap, fast items and season-friendly party speakers get higher targets. The 25,000 EGP Party 9000 gets a lower one because a new brand needs time to earn trust for big tickets. Together they land at 30.05% of stock value.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>SKU</th><th>Role</th><th class="r">Stock</th><th>Sell-through target</th><th class="r">Units</th><th class="r">Revenue (EGP)</th><th class="r">Max ad cost / order</th></tr></thead>
+    <tbody>
+      <tr><td><b>G68 PRO</b> soundbar</td><td><span class="pill a">Gift &amp; gaming hero</span></td><td class="r">200</td><td><div class="meter"><div class="track"><i style="width:28%"></i></div><span class="num">28%</span></div></td><td class="r">56</td><td class="r">868,000</td><td class="r">1,250</td></tr>
+      <tr><td><b>GF-403</b> (AX-101)</td><td><span class="pill a">Entry door-opener</span></td><td class="r">2,000</td><td><div class="meter"><div class="track"><i style="width:32%"></i></div><span class="num">32%</span></div></td><td class="r">640</td><td class="r">800,000</td><td class="r">190</td></tr>
+      <tr><td><b>FG206-22</b> (AX-BT303)</td><td><span class="pill a">Volume hero</span></td><td class="r">400</td><td><div class="meter"><div class="track"><i style="width:35%"></i></div><span class="num">35%</span></div></td><td class="r">140</td><td class="r">784,000</td><td class="r">560</td></tr>
+      <tr><td><b>FG206-18</b> (AX-BT302)</td><td><span class="pill">Core seller</span></td><td class="r">250</td><td><div class="meter"><div class="track"><i style="width:28.8%"></i></div><span class="num">29%</span></div></td><td class="r">72</td><td class="r">684,000</td><td class="r">850</td></tr>
+      <tr><td><b>PARTY 9000</b> (AX-BT301)</td><td><span class="pill">Halo / prestige</span></td><td class="r">100</td><td><div class="meter"><div class="track"><i style="width:22%"></i></div><span class="num">22%</span></div></td><td class="r">22</td><td class="r">550,000</td><td class="r">2,000</td></tr>
+      <tr><td><b>PARTY 2000</b> (AX-BT304)</td><td><span class="pill">New Year party pick</span></td><td class="r">200</td><td><div class="meter"><div class="track"><i style="width:35%"></i></div><span class="num">35%</span></div></td><td class="r">70</td><td class="r">490,000</td><td class="r">700</td></tr>
+      <tr><td><b>Nouren SP-20</b></td><td><span class="pill">Add-on / bundle</span></td><td class="r">800</td><td><div class="meter"><div class="track"><i style="width:35%"></i></div><span class="num">35%</span></div></td><td class="r">280</td><td class="r">182,000</td><td class="r">65</td></tr>
+      <tr><td><b>Nouren SP-30</b></td><td><span class="pill">Add-on / bundle</span></td><td class="r">400</td><td><div class="meter"><div class="track"><i style="width:40%"></i></div><span class="num">40%</span></div></td><td class="r">160</td><td class="r">72,000</td><td class="r">45</td></tr>
+      <tr><td><b>Nouren SP-40</b></td><td><span class="pill">Add-on / bundle</span></td><td class="r">150</td><td><div class="meter"><div class="track"><i style="width:40%"></i></div><span class="num">40%</span></div></td><td class="r">60</td><td class="r">48,000</td><td class="r">80</td></tr>
+      <tr><td><b>Nouren SP-10</b> (2U+1C)</td><td><span class="pill">Add-on / bundle</span></td><td class="r">250</td><td><div class="meter"><div class="track"><i style="width:40%"></i></div><span class="num">40%</span></div></td><td class="r">100</td><td class="r">37,500</td><td class="r">40</td></tr>
+      <tr class="total"><td>Total</td><td></td><td class="r">4,750</td><td><span class="num">30.05% of value</span></td><td class="r">1,600</td><td class="r">4,515,500</td><td class="r">458,400 total</td></tr>
+    </tbody>
+  </table></div>
+  <div class="grid2">
+    <div class="card"><h3>Where to put the ad money first</h3>
+      <ul>
+        <li><b>G68 PRO, GF-403 and FG206-22</b> get about half of all SKU ad spend. They carry 54% of target revenue.</li>
+        <li><b>Party 2000 and Party 9000</b> peak in December for New Year parties. Run them mostly as video, not static ads.</li>
+        <li><b>Nouren chargers</b> are too cheap to carry their own ads (an order at 375 to 800 EGP can't pay a 150+ EGP ad cost). Sell them as add-ons at checkout, in bundles, and on Amazon.eg and Noon where people search for chargers anyway.</li>
+      </ul>
+    </div>
+    <div class="card"><h3>Bundle ideas to move Nouren</h3>
+      <ul>
+        <li>Any Axiera speaker + SP-10 for 199 EGP extra (launch only).</li>
+        <li>G68 PRO + SP-40 free in White Friday week.</li>
+        <li>"Pick 2 chargers, save 15%" on the store and WhatsApp.</li>
+        <li>After a speaker is delivered, WhatsApp the buyer a charger offer on day 3.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section>
+  <span class="eyebrow">02 · Budget</span>
+  <h2>900,000 EGP over 3 months</h2>
+  <p>November gets the most because you are building pages and an audience from zero, then hitting White Friday in the same month. January drops as retargeting gets cheaper and reviews start doing some of the selling.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Line</th><th class="r">Nov</th><th class="r">Dec</th><th class="r">Jan</th><th class="r">Total</th><th class="r">Share</th></tr></thead>
+    <tbody>
+      <tr><td>Meta ads (Facebook + Instagram)</td><td class="r">135,000</td><td class="r">125,000</td><td class="r">90,000</td><td class="r">350,000</td><td class="r">38.9%</td></tr>
+      <tr><td>TikTok ads</td><td class="r">60,000</td><td class="r">48,000</td><td class="r">32,000</td><td class="r">140,000</td><td class="r">15.6%</td></tr>
+      <tr><td>Google (Search, Shopping/PMax, YouTube)</td><td class="r">35,000</td><td class="r">32,000</td><td class="r">28,000</td><td class="r">95,000</td><td class="r">10.6%</td></tr>
+      <tr><td>Influencers &amp; UGC creators</td><td class="r">65,000</td><td class="r">45,000</td><td class="r">25,000</td><td class="r">135,000</td><td class="r">15.0%</td></tr>
+      <tr><td>Content production (shoot, edit, design)</td><td class="r">55,000</td><td class="r">28,000</td><td class="r">16,000</td><td class="r">99,000</td><td class="r">11.0%</td></tr>
+      <tr><td>Setup &amp; tools (store, pixel, WhatsApp API)</td><td class="r">24,000</td><td class="r">6,000</td><td class="r">6,000</td><td class="r">36,000</td><td class="r">4.0%</td></tr>
+      <tr><td>Giveaways, sampling &amp; reserve</td><td class="r">15,000</td><td class="r">15,000</td><td class="r">15,000</td><td class="r">45,000</td><td class="r">5.0%</td></tr>
+      <tr class="total"><td>Total</td><td class="r">389,000</td><td class="r">299,000</td><td class="r">212,000</td><td class="r">900,000</td><td class="r">100%</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Paid ads by goal, month to month</h3>
+  <div style="display:grid;gap:10px">
+    <div style="display:grid;gap:4px"><span class="num" style="font-size:.85rem">Nov · 230,000</span>
+      <div class="split"><div style="width:40%;background:var(--navy)">Awareness 40%</div><div style="width:20%;background:#5b7fa8">Messages 20%</div><div style="width:30%;background:var(--accent)">Sales 30%</div><div style="width:10%;background:#b0442a">RT</div></div></div>
+    <div style="display:grid;gap:4px"><span class="num" style="font-size:.85rem">Dec · 205,000</span>
+      <div class="split"><div style="width:18%;background:var(--navy)">18%</div><div style="width:12%;background:#5b7fa8">12%</div><div style="width:50%;background:var(--accent)">Sales 50%</div><div style="width:20%;background:#b0442a">Retarget 20%</div></div></div>
+    <div style="display:grid;gap:4px"><span class="num" style="font-size:.85rem">Jan · 150,000</span>
+      <div class="split"><div style="width:10%;background:var(--navy)">10%</div><div style="width:10%;background:#5b7fa8">10%</div><div style="width:45%;background:var(--accent)">Sales 45%</div><div style="width:35%;background:#b0442a">Retarget 35%</div></div></div>
+    <div class="legend"><span style="--c:var(--navy)">Awareness (reach, video views)</span><span style="--c:#5b7fa8">Messages (WhatsApp, DM)</span><span style="--c:var(--accent)">Sales (purchase, catalog)</span><span style="--c:#b0442a">Retargeting</span></div>
+  </div>
+  <p>The SKU math in section 01 needs 458k EGP of paid spend to hit the order targets. The other 127k pays for awareness and retargeting, which every new brand needs before the sales campaigns start working.</p>
+</section>
+
+<section>
+  <span class="eyebrow">03 · Ads plan</span>
+  <h2>Five phases, from empty page to steady sales</h2>
+  <div class="phases">
+    <div class="phase"><div class="when"><b>Setup</b><span>1 to 7 Nov</span><span class="pill">No ads yet</span></div><div class="body">
+      <p>Nothing runs until the basics are live. Ads sent to an empty page with no reviews burn money.</p>
+      <ul>
+        <li>Create Facebook, Instagram and TikTok pages for Axiera. Nouren lives as a sub-line on the Axiera pages for now, one brand is cheaper to grow than two.</li>
+        <li>Online store with cash on delivery, card, and installments (valU, Aman, Souhoola) for anything above 5,000 EGP.</li>
+        <li>Meta Pixel + Conversions API, TikTok Pixel, Google Ads tag, product catalog synced.</li>
+        <li>WhatsApp Business number with quick replies and a catalog. Many Egyptian buyers want to ask before ordering.</li>
+        <li>List the Nouren range and GF-403 on Amazon.eg and Noon.</li>
+        <li>Post the first 9 pieces of content (see section 04) so the page looks alive.</li>
+        <li>Shoot day: all hero products, lifestyle scenes, 20+ short videos.</li>
+      </ul></div></div>
+
+    <div class="phase"><div class="when"><b>Launch &amp; warm-up</b><span>8 to 19 Nov</span><span class="pill a">~90k EGP</span></div><div class="body">
+      <p>Goal is to get seen and fill the retargeting pools. Sales come, but they are not the KPI yet.</p>
+      <ul>
+        <li><b>Meta:</b> video views campaign (ThruPlay) on 4 to 6 reels, broad Egypt targeting age 18 to 40, Cairo, Giza, Alex and Delta first. One messages campaign to WhatsApp for GF-403 and FG206-22.</li>
+        <li><b>TikTok:</b> Spark Ads on the first creator videos. Sound tests and "party on the roof" clips.</li>
+        <li><b>Google:</b> brand name search plus category terms like <span class="ar">سماعة بلوتوث</span> and <span class="ar">ساوند بار</span>.</li>
+        <li>Seed 8 to 12 micro creators (20k to 150k followers) with free units. Tech reviewers for G68 PRO, lifestyle and party creators for the speakers.</li>
+        <li>Launch giveaway: win a Party 2000, enter by following and tagging 2 friends.</li>
+      </ul>
+      <div class="kv"><span class="pill">KPI: video ThruPlay cost</span><span class="pill">KPI: WhatsApp chats</span><span class="pill">KPI: 5k to 10k followers</span></div></div></div>
+
+    <div class="phase"><div class="when"><b>White Friday</b><span>20 to 30 Nov</span><span class="pill a">~140k EGP</span></div><div class="body">
+      <p>The biggest shopping window of the quarter in Egypt. The last Friday is 27 Nov. Switch most spend to sales.</p>
+      <ul>
+        <li>Show the launch price against the MKT price as the offer. Only show a crossed-out price you can stand behind.</li>
+        <li><b>Meta:</b> Advantage+ Shopping or a sales campaign with the catalog. 3 ad sets: G68 PRO, speakers (FG206 range + Party), GF-403. Retarget video viewers and site visitors from phase 1 at higher bids.</li>
+        <li><b>TikTok:</b> conversion campaign on the best 3 Spark Ads from phase 1.</li>
+        <li><b>Google:</b> Shopping / Performance Max with the feed.</li>
+        <li>Countdown stories, "only X left" for Party 9000 (real stock count), bundle offers.</li>
+      </ul>
+      <div class="kv"><span class="pill">Target: ~30% of quarter orders</span><span class="pill">ROAS 4x+</span></div></div></div>
+
+    <div class="phase"><div class="when"><b>Gifts &amp; New Year</b><span>1 to 31 Dec</span><span class="pill a">205k EGP</span></div><div class="body">
+      <p>December is about gifting and parties. Party speakers and the soundbar are the stars.</p>
+      <ul>
+        <li>1 to 20 Dec: "the gift they'll actually use" angle. G68 PRO for gamers and movie nights, FG206 range for students and young buyers.</li>
+        <li>15 to 31 Dec: New Year party push on Party 2000 and Party 9000. Rooftop, chalet and Ain Sokhna / Sahel winter trip scenes.</li>
+        <li>Retarget everyone who watched 50%+ of a video or added to cart in Nov.</li>
+        <li>Delivery cut-off message: "order by 27 Dec to get it before New Year".</li>
+        <li>New Year giveaway to keep follower growth going.</li>
+      </ul>
+      <div class="kv"><span class="pill">Target: ~40% of quarter orders</span></div></div></div>
+
+    <div class="phase"><div class="when"><b>Proof &amp; momentum</b><span>1 to 31 Jan</span><span class="pill a">150k EGP</span></div><div class="body">
+      <p>Now you have buyers. Their reviews and videos become your best ads.</p>
+      <ul>
+        <li>Collect reviews and customer videos (give a small credit or SP-10 for a video review).</li>
+        <li>Retargeting share goes up to 35%. Upsell chargers to speaker buyers.</li>
+        <li>Coptic Christmas (7 Jan) gift angle, then mid-year school break in late Jan for students.</li>
+        <li>Push whichever SKUs are behind target. If G68 PRO is behind, test installment messaging ("from X EGP a month").</li>
+        <li>Start building content for Ramadan (around 8 Feb 2027). Family gatherings and soundbar for series nights.</li>
+      </ul>
+      <div class="kv"><span class="pill">Target: ~30% of quarter orders</span><span class="pill">Lower cost per order</span></div></div></div>
+  </div>
+
+  <div class="grid2">
+    <div class="card"><h3>Campaign rules</h3>
+      <ul>
+        <li>3 to 5 creatives per ad set. New creatives every 10 to 14 days.</li>
+        <li>Kill an ad once it spends 2x its target cost per order with no sale.</li>
+        <li>Scale winners by 20% every 2 to 3 days, not more.</li>
+        <li>Video first. 9:16 for Reels and TikTok, 4:5 for feed.</li>
+        <li>Count delivered orders, not placed orders. Cash on delivery refusals in Egypt can be 15 to 25%.</li>
+      </ul></div>
+    <div class="card"><h3>Audiences</h3>
+      <ul>
+        <li><b>Broad</b>: Egypt, 18 to 40, let the algorithm find buyers once the pixel has 50+ purchases.</li>
+        <li><b>Interests</b> (early weeks): gaming, PlayStation, music festivals, Sahel, Netflix, football.</li>
+        <li><b>Retargeting</b>: 50% video viewers, page engagers, site visitors 14 days, add to cart 7 days.</li>
+        <li><b>Lookalike</b>: from buyers once you pass 100 orders (expected early Dec).</li>
+      </ul></div>
+  </div>
+</section>
+
+<section>
+  <span class="eyebrow">04 · Content</span>
+  <h2>What to post and how</h2>
+  <p>People don't know Axiera yet, so content has two jobs: prove the sound is good, and prove you are a real company that delivers and honors warranty. Write in Egyptian Arabic. Keep product names in English.</p>
+  <div class="tbl"><table>
+    <thead><tr><th>Content pillar</th><th class="r">Share</th><th>What it looks like</th></tr></thead>
+    <tbody>
+      <tr><td><b>Sound proof</b></td><td class="r">30%</td><td>Bass tests, loud vs. phone speaker, battery test, water splash test, unboxing with real sound</td></tr>
+      <tr><td><b>Life with Axiera</b></td><td class="r">25%</td><td>Rooftop nights, chalet trips, match nights, PS5 with the soundbar, New Year party</td></tr>
+      <tr><td><b>Trust</b></td><td class="r">20%</td><td>Warranty explained, delivery to all governorates, cash on delivery, packing orders, customer reviews</td></tr>
+      <tr><td><b>Creators &amp; UGC</b></td><td class="r">15%</td><td>Reviews and reactions from micro creators and real customers</td></tr>
+      <tr><td><b>Offers</b></td><td class="r">10%</td><td>Launch price, bundles, White Friday, New Year, giveaways</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="grid2">
+    <div class="card"><h3>Posting rhythm</h3>
+      <ul>
+        <li><b>Instagram + Facebook:</b> 5 posts a week (3 reels, 1 carousel, 1 photo) and stories every day.</li>
+        <li><b>TikTok:</b> 1 video a day in Nov and Dec, 5 a week in Jan.</li>
+        <li>Best posting times in Egypt: 8 pm to 12 am, plus Friday afternoon.</li>
+        <li>Reply to every comment and DM within the hour during ad hours. Slow replies kill sales.</li>
+      </ul></div>
+    <div class="card"><h3>First 9 posts before ads start</h3>
+      <div class="grid9">
+        <div>Brand intro reel</div><div>G68 PRO hero shot</div><div>Party 9000 sound test</div>
+        <div>Full range lineup</div><div>GF-403 in hand</div><div>Warranty + COD card</div>
+        <div>FG206 outdoor reel</div><div>Nouren chargers</div><div>Giveaway post</div>
+      </div></div>
+  </div>
+
+  <h3>Hook ideas for the first 3 seconds</h3>
+  <div class="hooks">
+    <div class="hook"><span class="ar">سماعة بـ ١٢٥٠ جنيه؟ اسمع الباص الأول وبعدين احكم</span><small>GF-403 · sound test reel</small></div>
+    <div class="hook"><span class="ar">ساوند بار للبلايستيشن والصوت كأنك في السينما</span><small>G68 PRO · gaming setup</small></div>
+    <div class="hook"><span class="ar">جربناها على السطح الساعة ١٢ بالليل.. الجيران اشتكوا</span><small>Party 2000 / Party 9000 · New Year angle</small></div>
+    <div class="hook"><span class="ar">هدية رأس السنة اللي هيستخدمها بجد</span><small>G68 PRO, FG206 range · December gifting</small></div>
+    <div class="hook"><span class="ar">شاحن واحد للموبايل والإيربودز والساعة في نفس الوقت</span><small>Nouren SP-10 · add-on reel</small></div>
+    <div class="hook"><span class="ar">براند جديد؟ طب ده الضمان وده رقم خدمة العملاء</span><small>Trust video · use as retargeting ad</small></div>
+  </div>
+
+  <div class="grid2">
+    <div class="card"><h3>Creators plan (135k EGP)</h3>
+      <ul>
+        <li>8 to 12 micro creators in Nov and Dec, mix of tech, gaming and lifestyle.</li>
+        <li>15 UGC-style videos from paid creators, used as ads (ask for ad usage rights in writing).</li>
+        <li>Pay part in product to stretch the budget.</li>
+        <li>Give each creator a discount code so you can see who drives sales.</li>
+      </ul></div>
+    <div class="card"><h3>Production (99k EGP)</h3>
+      <ul>
+        <li>1 big shoot day in early Nov: product, lifestyle, 20+ short videos.</li>
+        <li>1 smaller New Year shoot in early Dec.</li>
+        <li>Phone-shot content in Jan. It looks more real and often converts better.</li>
+        <li>A freelance editor on a monthly fee for reels and ad variants.</li>
+      </ul></div>
+  </div>
+</section>
+
+<section>
+  <span class="eyebrow">05 · Tracking</span>
+  <h2>Numbers to check every week</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Metric</th><th>Healthy range (Egypt, new brand)</th><th>If it's off</th></tr></thead>
+    <tbody>
+      <tr><td>CPM</td><td class="num">25 to 60 EGP</td><td>Widen the audience, refresh creative</td></tr>
+      <tr><td>Link CTR</td><td class="num">1.2%+</td><td>Hook is weak, test new first 3 seconds</td></tr>
+      <tr><td>Store visit to order</td><td class="num">1% to 2.5%</td><td>Check price display, reviews, page speed, COD visibility</td></tr>
+      <tr><td>Order confirmation (COD calls)</td><td class="num">80%+</td><td>Call within 1 hour, confirm on WhatsApp</td></tr>
+      <tr><td>Delivery success</td><td class="num">85%+</td><td>Ship faster, send tracking, avoid weekend dispatch</td></tr>
+      <tr><td>ROAS on sales campaigns</td><td class="num">4x to 6x</td><td>Move budget to the SKU and creative that sells</td></tr>
+    </tbody>
+  </table></div>
+  <p>These ranges are estimates based on typical Egyptian e-commerce results. Treat weeks 1 to 3 as learning and set your own benchmarks from your data.</p>
+</section>
+
+<section>
+  <span class="eyebrow">06 · Watch out for</span>
+  <h2>Risks</h2>
+  <div class="grid2">
+    <div class="card"><h3>Trust gap</h3><p>New brand plus a 25,000 EGP speaker is a hard sell. Lead with warranty, COD, real reviews, and the Amazon/Noon listings as proof you exist.</p></div>
+    <div class="card"><h3>Cash on delivery refusals</h3><p>Plan for 15 to 25% refused orders. Confirm every order by phone or WhatsApp before shipping.</p></div>
+    <div class="card"><h3>Slow December delivery</h3><p>Couriers get busy late Dec. Book capacity early and set a clear last order date.</p></div>
+    <div class="card"><h3>Ad fatigue</h3><p>Small audiences see the same ads fast. Plan a creative refresh every two weeks.</p></div>
+  </div>
+</section>
+
+<footer>
+  Built from Product_MKT_Price_List_1.xlsx (10 SKUs, 4,750 units, 15,028,750 EGP at Sales Price). The editable budget and SKU model is in Axiera_Nouren_Launch_Budget.xlsx. Change the yellow cells to update targets and spend.
+</footer>
+</div>
