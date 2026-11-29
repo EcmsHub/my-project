@@ -1,0 +1,486 @@
+<title>EcomsHub Content Playbook</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600&family=Manrope:wght@400;500;700&display=swap">
+<style>
+/* Layout: single reading column, brand pill tags as section eyebrows, frosted cards only for posts */
+:root{
+  --bg:#EEF2F5; --surface:#FFFFFF; --ink:#0B1A26; --muted:#4F6170; --line:#D3DCE3;
+  --teal:#1C7F91; --coral:#D9512F; --sand:#A58C5C; --chip:#E1E9EF;
+  --display:"Sora","Segoe UI",system-ui,sans-serif; --body:"Manrope","Segoe UI",system-ui,sans-serif;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#07111D; --surface:#0E1C29; --ink:#E9F6F8; --muted:#9AB0BE; --line:#22364A;
+  --teal:#3DB3C7; --coral:#F16241; --sand:#C9B48A; --chip:#152738; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#07111D; --surface:#0E1C29; --ink:#E9F6F8; --muted:#9AB0BE; --line:#22364A;
+  --teal:#3DB3C7; --coral:#F16241; --sand:#C9B48A; --chip:#152738; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:0 64px}
+.wrap{max-width:860px;margin:0 auto}
+header{padding-block:56px 32px;border-bottom:1px solid var(--line)}
+h1,h2,h3{font-family:var(--display);font-weight:300;text-wrap:balance;letter-spacing:.01em}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.05;text-transform:uppercase;margin:12px 0 16px}
+h2{font-size:clamp(1.5rem,4vw,2rem);text-transform:uppercase;margin:0 0 16px;line-height:1.15}
+h3{font-size:1.15rem;font-weight:600;margin:0 0 8px}
+.lede{color:var(--muted);max-width:62ch;font-size:1.05rem}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:3px 12px;font:600 .72rem/1.6 var(--display);
+  letter-spacing:.12em;text-transform:uppercase;color:var(--muted);background:var(--chip)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);
+  display:flex;gap:6px;overflow-x:auto;padding-block:10px;scrollbar-width:none}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+nav a{white-space:nowrap;text-decoration:none;color:var(--ink);font:500 .85rem var(--body);padding:6px 12px;border-radius:999px}
+nav a:hover,nav a:focus-visible{background:var(--chip);outline:none}
+section{padding-block:48px 8px;border-bottom:1px solid var(--line)}
+section>.pill{margin-bottom:12px}
+p{margin:0 0 14px;max-width:68ch}
+ul,ol{padding-left:20px;margin:0 0 16px} li{margin-bottom:6px;max-width:66ch}
+.hl{color:var(--coral);font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;margin-bottom:20px}
+.cell{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}
+.cell b{display:block;font-family:var(--display);font-weight:600;margin-bottom:4px}
+.cell span{color:var(--muted);font-size:.92rem}
+.fix{display:grid;grid-template-columns:auto 1fr;gap:4px 14px;margin-bottom:20px}
+.fix dt{font:600 .75rem/1.9 var(--display);letter-spacing:.08em;text-transform:uppercase;color:var(--coral)}
+.fix dt.ok{color:var(--teal)}
+.fix dd{margin:0 0 10px;min-width:0}
+.tbl{overflow-x:auto;margin-bottom:20px;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:.92rem}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font:600 .72rem var(--display);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+tr:last-child td{border-bottom:0}
+.post{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:20px;margin-bottom:20px}
+.post-head{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.post-head .when{font:600 .95rem var(--display)}
+.tags{display:flex;gap:6px;flex-wrap:wrap}
+.label{font:600 .7rem var(--display);letter-spacing:.12em;text-transform:uppercase;color:var(--sand);margin:16px 0 6px}
+.copy{position:relative;background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:14px 14px 14px;white-space:pre-wrap;font-size:.93rem;min-width:0}
+.copy[dir="rtl"]{font-family:"Segoe UI",Tahoma,system-ui,sans-serif}
+.cbtn{float:right;margin:-4px -4px 6px 8px;font:600 .72rem var(--body);border:1px solid var(--line);background:var(--surface);color:var(--ink);
+  border-radius:999px;padding:4px 10px;cursor:pointer}
+.cbtn:focus-visible{outline:2px solid var(--teal);outline-offset:2px}
+.slides{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.slide{aspect-ratio:4/5;max-width:100%;border-radius:10px;padding:12px;display:flex;flex-direction:column;justify-content:space-between;
+  background:linear-gradient(160deg,#2E3D45,#07111D);color:#E9F6F8;font-size:.78rem;min-width:0}
+.slide.light{background:linear-gradient(160deg,#E3EAF0,#C9D5DE);color:#2E3D45}
+.slide .t{font:300 .95rem/1.15 var(--display);text-transform:uppercase}
+.slide .tg{font:600 .58rem var(--display);letter-spacing:.12em;border:1px solid currentColor;border-radius:999px;padding:1px 7px;align-self:flex-start;opacity:.8}
+.slide .b{opacity:.85}
+.script{font-size:.9rem}
+.script td:first-child{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--muted)}
+.prompt{font-family:ui-monospace,Menlo,monospace;font-size:.82rem}
+.ideas{columns:2 300px;column-gap:28px} .ideas li{break-inside:avoid}
+code{font-family:ui-monospace,Menlo,monospace;font-size:.88em;background:var(--chip);padding:1px 5px;border-radius:4px}
+footer{padding-top:32px;color:var(--muted);font-size:.9rem}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+html{scroll-behavior:smooth}
+</style>
+
+<div class="wrap">
+<header>
+  <span class="pill">Content Playbook · IG + LinkedIn</span>
+  <h1>From brand statements<br>to a feed people save.</h1>
+  <p class="lede">How EcomsHub goes from 6 followers to a page that teaches marketplace sellers in Egypt, KSA and UAE something useful every day, and turns that attention into strategy calls. Includes an audit of the current grid, the daily system, a full first week of ready posts, and an ideas bank.</p>
+</header>
+
+<nav aria-label="Sections">
+  <a href="#audit">Audit</a><a href="#plan">The system</a><a href="#daily">Daily routine</a><a href="#week1">Week 1 posts</a><a href="#ideas">Ideas bank</a><a href="#engine">The engine</a><a href="#targets">90-day targets</a>
+</nav>
+
+<section id="audit">
+  <span class="pill">Audit</span>
+  <h2>What the current grid gets right, and what's holding it back</h2>
+  <p>The look is strong. Cinematic images, a calm palette, pill tags and the little arrow already feel premium and consistent. That's worth keeping. The problem is the content inside the frames.</p>
+  <dl class="fix">
+    <dt class="ok">Keep</dt><dd>Visual system. Pill tag, arrow, mist blue and slate palette, glass cards. It's recognisable and should stay as the template.</dd>
+    <dt>Issue</dt><dd><b>All 9 posts talk about EcomsHub.</b> "We open markets", "We handle it all". A stranger has no reason to follow because nothing teaches them anything. Rule from now on: 4 out of 5 posts are about the seller's problem, 1 is about us.</dd>
+    <dt>Issue</dt><dd><b>No video.</b> Reels are where new followers come from on Instagram. Statics mostly reach people who already follow you. With 6 followers, the page needs reels to be found at all.</dd>
+    <dt>Issue</dt><dd><b>No people.</b> No founder, no team, no client. B2B buyers hire people they trust. Faces on reels and LinkedIn will do more than any render.</dd>
+    <dt>Fix now</dt><dd><b>Typos.</b> The first post says "eCommernce". The marketplace post labels Jumia's logo as "Amtia". Small, but a client spots it and wonders about the quality of their listings.</dd>
+    <dt>Fix now</dt><dd><b>Unsourced numbers.</b> "+248% engagement" and "6-10x ROAS" with no client or timeframe read like stock graphics. Either tie them to a real case ("BergHOFF on Noon, Q3") or drop them.</dd>
+    <dt>Fix now</dt><dd><b>Marketplace mismatch.</b> The grid shows Jumia, the website lists Namshi, SACO and Home Centre. Pick one list and use it everywhere.</dd>
+    <dt>Issue</dt><dd><b>The client logos aren't used.</b> Tupperware, Vileda, BergHOFF and Wasfaty are on the website but nowhere on IG. That's your best proof. Get approval and use them.</dd>
+  </dl>
+</section>
+
+<section id="plan">
+  <span class="pill">The system</span>
+  <h2>Six pillars, one weekly rhythm</h2>
+  <p>Every post belongs to one pillar. That keeps the feed varied without having to think up a new direction each morning.</p>
+  <div class="grid">
+    <div class="cell"><b>Teach</b><span>Buy box, listing fixes, ACoS math, Noon vs Amazon, image rules. The posts people save.</span></div>
+    <div class="cell"><b>Myth vs reality</b><span>"More ads means more sales." "Cheapest price always wins." Short reels that start an argument in the comments.</span></div>
+    <div class="cell"><b>Proof</b><span>Before and after listings, mini case studies, dashboard clips. Approved numbers only.</span></div>
+    <div class="cell"><b>Behind the scenes</b><span>How the team audits a listing, a day as an account manager, the tools on screen.</span></div>
+    <div class="cell"><b>Market pulse</b><span>White Friday, Ramadan, Prime Day, new Noon or Amazon.sa rules. Timely, so the algorithm pushes it.</span></div>
+    <div class="cell"><b>Lead magnet</b><span>"Comment AUDIT and we'll review one listing for free." This is where followers become calls.</span></div>
+  </div>
+
+  <div class="tbl"><table>
+    <thead><tr><th>Day</th><th>Instagram</th><th>LinkedIn</th><th>Pillar</th></tr></thead>
+    <tbody>
+      <tr><td>Sunday</td><td>Reel</td><td>Text post (founder)</td><td>Market pulse</td></tr>
+      <tr><td>Monday</td><td>Carousel</td><td>PDF carousel</td><td>Teach</td></tr>
+      <tr><td>Tuesday</td><td>Reel</td><td>Rest</td><td>Myth vs reality</td></tr>
+      <tr><td>Wednesday</td><td>Static</td><td>Text post</td><td>Proof</td></tr>
+      <tr><td>Thursday</td><td>Reel</td><td>Short video</td><td>Behind the scenes</td></tr>
+      <tr><td>Friday</td><td>Stories only</td><td>Rest</td><td>Teach (quiz, poll)</td></tr>
+      <tr><td>Saturday</td><td>Carousel</td><td>PDF carousel</td><td>Lead magnet</td></tr>
+    </tbody>
+  </table></div>
+  <p>That's 3 reels, 3 carousels or statics on IG, and 4 to 5 LinkedIn posts a week. Stories run every day (a poll, a repost, one behind-the-scenes clip, the booking link).</p>
+
+  <h3>What actually makes B2B content spread</h3>
+  <ul>
+    <li><b>Hook with a number or a named pain</b> in the first second. "Your Noon listing has 3,000 views and 4 sales. Here's why."</li>
+    <li><b>Make it saveable.</b> Checklists, step-by-steps and calculators get saved, and saves push reach harder than likes.</li>
+    <li><b>Comment-to-DM keywords.</b> "Comment KSA for the market entry checklist." Set up auto-DM through ManyChat or Meta's built-in auto-reply. Comments boost reach and every DM is a lead.</li>
+    <li><b>LinkedIn runs on people, not pages.</b> The founder posts from a personal profile, the company page reshares. Personal profiles get many times the reach.</li>
+    <li><b>Bilingual.</b> English carousels, Egyptian Arabic voiceover on some reels. Arabic reels compete with far fewer B2B accounts.</li>
+    <li><b>Collabs.</b> Use IG's Collab post with clients and with tools you use (shipping, payment, Shopify apps). Your post shows on their audience too.</li>
+  </ul>
+  <p>A straight word on "viral": no one can promise a specific post goes viral. What does work is posting useful things often enough that a few of them break out, then making more of whatever worked. The engine and the Friday review are built for that loop.</p>
+</section>
+
+<section id="daily">
+  <span class="pill">Daily routine</span>
+  <h2>About 60 minutes a day</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>When</th><th>Task</th><th>Time</th></tr></thead>
+    <tbody>
+      <tr><td>Sunday</td><td>Run the engine for the week. Review drafts, add real numbers, approve.</td><td>60 min</td></tr>
+      <tr><td>Sunday</td><td>Batch-film 3 reels (one location, one outfit, phone on a tripod).</td><td>45 min</td></tr>
+      <tr><td>Monday</td><td>Design the week's statics and carousels in the Canva template. Schedule everything.</td><td>90 min</td></tr>
+      <tr><td>Every day</td><td>Reply to every comment and DM within 1 hour of posting.</td><td>20 min</td></tr>
+      <tr><td>Every day</td><td>Leave 10 thoughtful comments on posts by target brands, sellers and marketplace managers.</td><td>15 min</td></tr>
+      <tr><td>Every day</td><td>Post 3 to 5 stories.</td><td>10 min</td></tr>
+      <tr><td>Friday</td><td>Check saves, shares, DMs and profile visits per post. Note the top 2 in <code>strategy.json</code>.</td><td>20 min</td></tr>
+    </tbody>
+  </table></div>
+  <p>Posting windows (Gulf time): Instagram 7 to 9 pm, LinkedIn 9 to 10:30 am Sunday to Thursday.</p>
+</section>
+
+<section id="week1">
+  <span class="pill">Week 1 · Ready to post</span>
+  <h2>Mon 30 Nov to Sun 6 Dec</h2>
+  <p>White Friday just ended and Ramadan 2027 starts around 8 February, so this week uses both. Anything in [brackets] needs a real number from the team before posting.</p>
+
+  <!-- MON -->
+  <article class="post">
+    <div class="post-head"><span class="when">Mon 30 Nov</span><div class="tags"><span class="pill">Teach</span><span class="pill">IG carousel + LI PDF</span></div></div>
+    <h3>5 reasons your Noon listing gets views but no sales</h3>
+    <div class="label">Slides (4:5)</div>
+    <div class="slides">
+      <div class="slide"><span class="tg">LISTING DOCTOR</span><span class="t">Views but<br>no sales?</span><span class="b">5 fixes. Save this.</span></div>
+      <div class="slide light"><span class="tg">01</span><span class="t">Main image</span><span class="b">Product fills 85% of the frame. White background. No text.</span></div>
+      <div class="slide light"><span class="tg">02</span><span class="t">Title</span><span class="b">Brand, product, key spec, size. Search words first, adjectives never.</span></div>
+      <div class="slide light"><span class="tg">03</span><span class="t">Price gap</span><span class="b">You're 12% above the buy box winner? Shoppers see it.</span></div>
+      <div class="slide light"><span class="tg">04</span><span class="t">Reviews</span><span class="b">Under 10 ratings, most people scroll on. Use Noon's review programs.</span></div>
+      <div class="slide light"><span class="tg">05</span><span class="t">Delivery</span><span class="b">"Get it tomorrow" beats "3 to 5 days". FBN or Express changes conversion.</span></div>
+      <div class="slide"><span class="tg">FREE</span><span class="t">Want us to<br>check yours?</span><span class="b">Comment AUDIT</span></div>
+    </div>
+    <div class="label">Instagram caption</div>
+    <div class="copy"><button class="cbtn" type="button">Copy</button>3,000 views. 4 orders. Sound familiar?
+
+When a Noon listing gets traffic but doesn't convert, it's almost always one of these five.
+
+1. The main image doesn't sell on a phone screen
+2. The title is written for humans, not for search
+3. Your price sits above the buy box winner
+4. Too few reviews to feel safe
+5. Delivery promise is slower than the next seller
+
+Fix the first one you see. Then the next.
+
+Comment AUDIT and we'll review one of your listings for free.
+
+#noonseller #ecommerceegypt #ecommerceksa #ecommerceuae #amazonseller #marketplaceseller #onlinebusiness #ecommercetips #نون #تجارة_الكترونية</div>
+    <div class="label">Arabic caption</div>
+    <div class="copy" dir="rtl" lang="ar"><button class="cbtn" type="button">نسخ</button>٣٠٠٠ زيارة و٤ طلبات بس؟
+
+لو منتجك على نون بيجيب زيارات ومش بيبيع، غالباً السبب واحد من دول:
+
+١. الصورة الرئيسية مش مقنعة على الموبايل
+٢. العنوان مكتوب للناس مش للبحث
+٣. سعرك أعلى من صاحب الـ Buy Box
+٤. التقييمات قليلة
+٥. التوصيل أبطأ من المنافس
+
+اكتب AUDIT في الكومنتات وهنراجع لك منتج واحد مجاناً.</div>
+    <div class="label">LinkedIn (founder profile)</div>
+    <div class="copy"><button class="cbtn" type="button">Copy</button>We audited [number] Noon listings last month.
+
+The ones with traffic and no sales had the same five problems. Almost every time.
+
+The main image looked fine on a laptop and weak on a phone. 80% of Noon traffic is mobile.
+
+Titles were written like ads. "Premium luxury cookware set" ranks for nothing. "BergHOFF 10-piece stainless steel cookware set, induction" ranks for six searches.
+
+Prices sat a few percent above the buy box winner. Shoppers notice.
+
+Under 10 reviews. Most people won't be the first.
+
+Slower delivery than the seller next to them.
+
+None of this needs a bigger ad budget. It needs someone to look.
+
+Which of the five do you see most in your category?</div>
+    <div class="label">Visual prompt (cover)</div>
+    <div class="copy prompt"><button class="cbtn" type="button">Copy</button>Close-up of a hand holding a smartphone showing an online product page, screen softly glowing, cinematic editorial photography, soft window light, muted mist-blue and deep slate palette, sand-gold highlights, shallow depth of field, large empty space top-left for headline, 4:5 vertical</div>
+  </article>
+
+  <!-- TUE -->
+  <article class="post">
+    <div class="post-head"><span class="when">Tue 1 Dec</span><div class="tags"><span class="pill">Myth vs reality</span><span class="pill">IG reel · 25s</span></div></div>
+    <h3>"Just spend more on ads"</h3>
+    <div class="tbl"><table class="script">
+      <thead><tr><th>Sec</th><th>Visual</th><th>Voiceover</th><th>On screen</th></tr></thead>
+      <tbody>
+        <tr><td>0 to 2</td><td>Founder to camera, office background, slight push-in</td><td>"Your sales are flat, so you double the ad budget."</td><td>MYTH: MORE ADS = MORE SALES</td></tr>
+        <tr><td>2 to 7</td><td>Screen recording of an ads dashboard, cursor on ACoS</td><td>"If the listing doesn't convert, you're paying twice as much to send people to a page that doesn't sell."</td><td>ACoS 38% → 61%</td></tr>
+        <tr><td>7 to 15</td><td>Split screen, weak listing vs fixed listing</td><td>"Fix the page first. Images, title, price, reviews. Then turn ads up."</td><td>FIX → THEN SCALE</td></tr>
+        <tr><td>15 to 22</td><td>Founder to camera</td><td>"Ads amplify what's already there. Good or bad."</td><td>ADS ARE A MEGAPHONE</td></tr>
+        <tr><td>22 to 25</td><td>Logo end card, mist-blue background</td><td>"Comment ACOS for our free calculator."</td><td>COMMENT "ACOS"</td></tr>
+      </tbody>
+    </table></div>
+    <div class="label">Instagram caption</div>
+    <div class="copy"><button class="cbtn" type="button">Copy</button>Ads don't fix a listing. They amplify it.
+
+If your conversion rate is low, more budget just means you pay more to lose the same shoppers.
+
+Fix the page. Then scale.
+
+Comment ACOS and we'll send you our free ACoS calculator.
+
+#amazonppc #amazonads #noonads #ecommercemarketing #acos #sellercentral #amazonsellerksa #ecommerceegypt #اعلانات_امازون</div>
+    <div class="label">Note</div>
+    <p>The ACoS numbers on screen are illustrative. Label them "example" in small text, or swap in a real anonymised case.</p>
+  </article>
+
+  <!-- WED -->
+  <article class="post">
+    <div class="post-head"><span class="when">Wed 2 Dec</span><div class="tags"><span class="pill">Proof</span><span class="pill">IG static + LI text</span></div></div>
+    <h3>Before and after: one listing, 30 days</h3>
+    <div class="label">Static layout (4:5)</div>
+    <p>Left half: old main image, greyed out. Right half: new main image, full color. Pill tag top-left "BEFORE / AFTER". Glass card at the bottom with three numbers: conversion [x% → y%], sessions [x → y], orders [x → y]. One coral number, the biggest jump. Client name or category under the card.</p>
+    <div class="label">Instagram caption</div>
+    <div class="copy"><button class="cbtn" type="button">Copy</button>Same product. Same price. Same ad budget.
+
+What changed in 30 days:
+New main image
+Title rebuilt around 6 real search terms
+A+ content with size and use cases
+Moved to Express delivery
+
+Conversion went from [x%] to [y%].
+
+Swipe nothing. That's the whole trick. Small fixes, done properly.
+
+Want this for your listing? Comment AUDIT.
+
+#beforeandafter #amazonlisting #noonseller #productphotography #ecommercegrowth #ecommerceksa #ecommerceuae #ecomshub</div>
+    <div class="label">LinkedIn</div>
+    <div class="copy"><button class="cbtn" type="button">Copy</button>A [category] brand came to us with a listing that had been live for a year.
+
+Good product. Fair price. Steady traffic. Weak sales.
+
+We didn't touch the ad budget. We changed four things:
+
+1. Main image reshot for mobile
+2. Title rebuilt around real search terms
+3. A+ content that answers the size question before it's asked
+4. Express delivery
+
+30 days later conversion was [y%], up from [x%].
+
+The lesson is boring and that's why it's useful. Most growth on marketplaces is hiding in the listing, not in the ads.
+
+What's the one listing in your catalogue you'd want us to look at?</div>
+  </article>
+
+  <!-- THU -->
+  <article class="post">
+    <div class="post-head"><span class="when">Thu 3 Dec</span><div class="tags"><span class="pill">Behind the scenes</span><span class="pill">IG reel + LI video · 30s</span></div></div>
+    <h3>How we audit a listing in 10 minutes</h3>
+    <div class="tbl"><table class="script">
+      <thead><tr><th>Sec</th><th>Visual</th><th>Voiceover</th><th>On screen</th></tr></thead>
+      <tbody>
+        <tr><td>0 to 2</td><td>Timer starts on screen, hands on keyboard</td><td>"10 minutes. One listing. Here's our checklist."</td><td>10:00</td></tr>
+        <tr><td>2 to 8</td><td>Phone held up showing the listing</td><td>"First, we look at it on a phone. Never a laptop."</td><td>1. MOBILE FIRST</td></tr>
+        <tr><td>8 to 14</td><td>Search bar typing a keyword</td><td>"Then we search like a customer. Where does it show up?"</td><td>2. SEARCH RANK</td></tr>
+        <tr><td>14 to 20</td><td>Competitor tabs side by side</td><td>"Price and delivery against the top three sellers."</td><td>3. BUY BOX CHECK</td></tr>
+        <tr><td>20 to 26</td><td>Scrolling reviews, highlighting a complaint</td><td>"Bad reviews tell you what to fix in the description."</td><td>4. REVIEWS = BRIEF</td></tr>
+        <tr><td>26 to 30</td><td>Timer stops, team member smiles at camera</td><td>"Want us to do yours? Comment AUDIT."</td><td>COMMENT "AUDIT"</td></tr>
+      </tbody>
+    </table></div>
+    <p>Film with a real team member, real screen. Use a client listing only with permission, or a public listing from an unrelated brand.</p>
+  </article>
+
+  <!-- FRI -->
+  <article class="post">
+    <div class="post-head"><span class="when">Fri 4 Dec</span><div class="tags"><span class="pill">Teach</span><span class="pill">IG stories only</span></div></div>
+    <h3>Story quiz: which marketplace for KSA?</h3>
+    <ol>
+      <li>Poll: "Are you selling in Saudi Arabia yet?" Yes / Planning to</li>
+      <li>Quiz: "Which marketplace has more traffic in KSA?" Amazon.sa / Noon / About the same. Reveal: "Depends on the category" with 3 short examples.</li>
+      <li>Slider: "How ready is your brand for KSA?"</li>
+      <li>Text slide: "We made a KSA entry checklist. DM us KSA to get it."</li>
+      <li>Link sticker to ecomshub.com, "Book a free 30-min call".</li>
+    </ol>
+  </article>
+
+  <!-- SAT -->
+  <article class="post">
+    <div class="post-head"><span class="when">Sat 5 Dec</span><div class="tags"><span class="pill">Lead magnet</span><span class="pill">IG carousel + LI PDF</span></div></div>
+    <h3>Ramadan starts in 9 weeks. Your stock order should go out this month.</h3>
+    <div class="slides">
+      <div class="slide"><span class="tg">RAMADAN 2027</span><span class="t">9 weeks<br>to go</span><span class="b">The countdown sellers forget.</span></div>
+      <div class="slide light"><span class="tg">WEEK 9</span><span class="t">Forecast</span><span class="b">Pull last Ramadan's sales by SKU. Add your growth rate.</span></div>
+      <div class="slide light"><span class="tg">WEEK 8</span><span class="t">Order stock</span><span class="b">Import lead times plus FBN or FBA inbound queues.</span></div>
+      <div class="slide light"><span class="tg">WEEK 6</span><span class="t">Content</span><span class="b">Ramadan images, bundles, gift sets ready.</span></div>
+      <div class="slide light"><span class="tg">WEEK 4</span><span class="t">Inbound</span><span class="b">Stock checked in at the warehouse. Not "on the way".</span></div>
+      <div class="slide light"><span class="tg">WEEK 2</span><span class="t">Ads warm-up</span><span class="b">Start campaigns early so they learn before peak.</span></div>
+      <div class="slide"><span class="tg">FREE</span><span class="t">Get the full<br>planner</span><span class="b">Comment PLAN</span></div>
+    </div>
+    <div class="label">Instagram caption</div>
+    <div class="copy"><button class="cbtn" type="button">Copy</button>Ramadan starts around 8 February.
+
+That feels far away. It isn't.
+
+If your stock ships from China or Turkey, and it has to check in at a Noon or Amazon warehouse, the order needs to go out this month.
+
+Save this timeline. Send it to whoever handles your stock.
+
+Comment PLAN and we'll send the full Ramadan planner.
+
+#ramadan2027 #ramadansale #noonseller #amazonksa #ecommerceplanning #inventorymanagement #ecommerceegypt #ecommerceuae #رمضان</div>
+  </article>
+
+  <!-- SUN -->
+  <article class="post">
+    <div class="post-head"><span class="when">Sun 6 Dec</span><div class="tags"><span class="pill">Market pulse</span><span class="pill">IG reel + LI text</span></div></div>
+    <h3>3 things White Friday taught us this year</h3>
+    <div class="label">Reel outline (20s, founder to camera)</div>
+    <ol>
+      <li>Hook: "White Friday is over. Here's what actually worked." (on screen: WHITE FRIDAY, LESSONS)</li>
+      <li>Lesson 1: Brands that had stock checked in two weeks early kept the buy box. [Real observation from your accounts]</li>
+      <li>Lesson 2: Bundles beat discounts on margin. [Example]</li>
+      <li>Lesson 3: Ads bought in the last 48 hours cost [x]% more. Start earlier.</li>
+      <li>CTA: "Planning Ramadan? Comment PLAN."</li>
+    </ol>
+    <div class="label">LinkedIn</div>
+    <div class="copy"><button class="cbtn" type="button">Copy</button>White Friday is done. I asked our account managers one question.
+
+What separated the brands that grew from the ones that didn't?
+
+Three answers came up again and again.
+
+Stock was checked in early. Not shipped. Checked in. Brands that ran out on day two lost the buy box and never got it back that week.
+
+Bundles did better than deep discounts. Same sales, much healthier margin.
+
+Ad costs jumped in the last 48 hours. The brands that started campaigns a week early paid less and ranked higher.
+
+None of it is complicated. It's planning.
+
+Ramadan is 9 weeks away. Same rules apply.
+
+What was your biggest lesson this White Friday?</div>
+  </article>
+</section>
+
+<section id="ideas">
+  <span class="pill">Ideas bank</span>
+  <h2>40 more posts, ready to brief</h2>
+  <h3>Reels</h3>
+  <ol class="ideas">
+    <li>"I asked ChatGPT to write my Amazon title" vs what we wrote. Then search results.</li>
+    <li>Noon vs Amazon.sa vs Trendyol in 30 seconds. Who each one suits.</li>
+    <li>Rating a follower's listing live, 1 to 10 (from DMs).</li>
+    <li>"POV: you lost the buy box at 2 am." Then the 3 things we check.</li>
+    <li>Day in the life of an EcomsHub account manager.</li>
+    <li>3 product photo mistakes in 15 seconds, with fixes shown.</li>
+    <li>What GEO is and why ChatGPT should mention your brand.</li>
+    <li>The 5 numbers we check every morning on a client dashboard.</li>
+    <li>"How much does it cost to start selling on Noon?" Real breakdown.</li>
+    <li>Team reacts to the worst listing they've seen this month (anonymised).</li>
+    <li>Arabic reel: "ليه منتجك مش بيبيع على أمازون؟"</li>
+    <li>Selling in KSA from Egypt. What you need in 4 steps.</li>
+    <li>One AI automation that saves our clients 10 hours a week, shown on screen.</li>
+    <li>Myth: "The cheapest seller always wins the buy box."</li>
+    <li>Client video testimonial, 20 seconds, phone-shot is fine.</li>
+    <li>"We said no to a client. Here's why." Honesty builds trust.</li>
+    <li>Ramadan countdown series, one tip a week for 8 weeks.</li>
+    <li>Shopify vs marketplace. Do you need both?</li>
+    <li>Unboxing a client product, then showing its listing before and after.</li>
+    <li>Founder answers the top question from DMs every Thursday.</li>
+  </ol>
+  <h3>Carousels and statics</h3>
+  <ol class="ideas">
+    <li>The ACoS formula, explained with one real example.</li>
+    <li>Amazon.sa image requirements in one cheat sheet.</li>
+    <li>KSA market entry checklist (lead magnet: KSA).</li>
+    <li>MENA eCommerce calendar 2027. Every sale date worth planning for.</li>
+    <li>10 title formulas by category (fashion, home, beauty, auto parts).</li>
+    <li>What "account health" means and the 4 metrics that get you suspended.</li>
+    <li>FBN vs FBA vs self-ship. Cost and speed compared.</li>
+    <li>Client spotlight: Tupperware, BergHOFF or Vileda (with approval).</li>
+    <li>The 7-step EcomsHub process (your existing "From setup to scale" post, rewritten as a how-to).</li>
+    <li>Quote card from the founder. One strong opinion per month.</li>
+    <li>Auto spare parts listings: why fitment data is everything.</li>
+    <li>"Saved you a meeting": 5 questions to ask any eCommerce agency.</li>
+    <li>Glossary: buy box, ACoS, TACoS, BSR, A+ content, in plain words.</li>
+    <li>Monthly "what changed on Noon and Amazon" roundup.</li>
+    <li>Hiring post or team intro. Faces make the page human.</li>
+    <li>Year in review: [approved numbers] across clients in 2026.</li>
+    <li>"Steal this" A+ content layout template.</li>
+    <li>Pricing strategy: when to match, when to hold, when to bundle.</li>
+    <li>Beauty brands on Noon: the 5 listing rules for the category.</li>
+    <li>Free tool roundup: what we use for keyword research and reporting.</li>
+  </ol>
+</section>
+
+<section id="engine">
+  <span class="pill">The engine</span>
+  <h2>How the auto-generator works</h2>
+  <p>The tool lives in the <code>content-engine</code> folder of your GitHub repo. It reads two files:</p>
+  <ul>
+    <li><code>brand.json</code> has your voice rules, colors, fonts, services, clients and the "never invent numbers" rule.</li>
+    <li><code>strategy.json</code> has the pillars, the weekly rhythm above, posting times and the lead keywords.</li>
+  </ul>
+  <p>Run it once a week and it writes one file per day with the hook, reel script and shot list or carousel slides, English and Arabic captions, hashtags, the LinkedIn post and first comment, story ideas, and image prompts in your style. It remembers past ideas so it doesn't repeat itself, and it puts [APPROVED NUMBER] wherever a real figure is needed.</p>
+  <div class="copy prompt"><button class="cbtn" type="button">Copy</button>pip install -r requirements.txt
+export ANTHROPIC_API_KEY=your_key
+python generate.py --start 2026-12-07 --days 7</div>
+  <p style="margin-top:14px">For visuals, paste the generated prompts into an image tool and drop the slide text into one Canva template built from your current posts. That keeps every post on-brand without designing from scratch.</p>
+</section>
+
+<section id="targets">
+  <span class="pill">90-day targets</span>
+  <h2>What to measure</h2>
+  <div class="tbl"><table>
+    <thead><tr><th>Metric</th><th>Day 30</th><th>Day 90</th><th>Why it matters</th></tr></thead>
+    <tbody>
+      <tr><td>IG followers</td><td>300</td><td>1,500</td><td>Audience to sell to later</td></tr>
+      <tr><td>Saves per carousel</td><td>15+</td><td>50+</td><td>Best signal the content is useful</td></tr>
+      <tr><td>Keyword comments and DMs a week</td><td>5</td><td>25</td><td>These are leads</td></tr>
+      <tr><td>Strategy calls booked from social</td><td>2</td><td>8 a month</td><td>The real goal</td></tr>
+      <tr><td>LinkedIn founder followers</td><td>+200</td><td>+1,000</td><td>Decision makers live here</td></tr>
+    </tbody>
+  </table></div>
+  <p>These are starting goals for a page this size, posting at this rhythm with no paid spend. Boosting the 2 best posts each month with a small budget will speed it up. Review every 30 days and adjust.</p>
+</section>
+
+<footer>Built for EcomsHub · ecomshub.com · Voice and visuals follow the brand guide in the content engine.</footer>
+</div>
+
+<script>
+document.querySelectorAll('.cbtn').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var box=btn.parentElement, text=box.innerText.replace(btn.innerText,'').trim(), label=btn.innerText;
+    var done=function(){btn.innerText='✓';setTimeout(function(){btn.innerText=label},1500)};
+    var fallback=function(){var r=document.createRange();r.selectNodeContents(box);var s=getSelection();s.removeAllRanges();s.addRange(r)};
+    if(navigator.clipboard){navigator.clipboard.writeText(text).then(done,fallback)}else{fallback()}
+  });
+});
+</script>
