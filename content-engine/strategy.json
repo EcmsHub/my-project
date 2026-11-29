@@ -1,0 +1,27 @@
+{
+  "pillars": {
+    "teach": "Marketplace tips people save. How the buy box works, listing fixes, ACoS math, Noon vs Amazon, image rules.",
+    "proof": "Before and after, client wins, mini case studies, dashboard screenshots (approved numbers only).",
+    "behind_the_scenes": "Team at work, a day in the life of an account manager, how we audit a listing, tools we use.",
+    "market_pulse": "News and seasonal moments in MENA eCommerce. White Friday, Ramadan, Prime Day, new marketplace rules.",
+    "myth_vs_reality": "Bust common beliefs. 'More ads = more sales', 'Cheapest price wins', 'Noon is only for electronics'.",
+    "lead_magnet": "Free audit, checklist, template, or strategy call. Comment a keyword to get it."
+  },
+  "weekly_rhythm": {
+    "Sunday":    {"instagram": "reel",          "linkedin": "text_post",       "pillar": "market_pulse"},
+    "Monday":    {"instagram": "carousel",      "linkedin": "carousel_pdf",    "pillar": "teach"},
+    "Tuesday":   {"instagram": "reel",          "linkedin": "none",            "pillar": "myth_vs_reality"},
+    "Wednesday": {"instagram": "static",        "linkedin": "text_post",       "pillar": "proof"},
+    "Thursday":  {"instagram": "reel",          "linkedin": "short_video",     "pillar": "behind_the_scenes"},
+    "Friday":    {"instagram": "stories_only",  "linkedin": "none",            "pillar": "teach"},
+    "Saturday":  {"instagram": "carousel",      "linkedin": "carousel_pdf",    "pillar": "lead_magnet"}
+  },
+  "daily_stories": "3 to 5 stories every day: a poll or quiz, a repost of the feed post, one behind-the-scenes clip, and a link sticker to the booking page.",
+  "posting_times_gst": {"instagram": "19:00 to 21:00", "linkedin": "09:00 to 10:30 Sun to Thu"},
+  "lead_keywords": {
+    "AUDIT": "Free listing audit for one ASIN or Noon SKU",
+    "KSA": "Market entry checklist for selling in Saudi Arabia",
+    "ACOS": "ACoS calculator sheet",
+    "PLAN": "30-min strategy call link"
+  }
+}

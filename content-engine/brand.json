@@ -1,0 +1,70 @@
+{
+  "name": "EcomsHub",
+  "website": "https://ecomshub.com",
+  "booking_cta": "Book a free 30-min strategy call at ecomshub.com",
+  "whatsapp": "https://wa.me/201097560911",
+  "instagram": "@ecomshub3",
+  "positioning": "Not another agency. An eCommerce growth engine and partner for brands across Egypt, KSA, UAE and Africa. Strategy x Operations x Intelligence.",
+  "audience": [
+    "Founders and owners of SME brands in Egypt, KSA and UAE who sell or want to sell on Amazon, Noon, Trendyol, Namshi or Shopify",
+    "eCommerce managers at established brands (FMCG, home, beauty, fashion, auto parts) who are stretched thin",
+    "Manufacturers going direct to consumer for the first time"
+  ],
+  "pain_points": [
+    "Listings get views but no sales",
+    "Losing the buy box to cheaper sellers",
+    "Ad spend (ACoS) eating the margin",
+    "Stock-outs during peak seasons like White Friday and Ramadan",
+    "Too many channels, no single view of numbers",
+    "Do not know which marketplace to start with in KSA or UAE"
+  ],
+  "services": [
+    "Marketplace Management (Amazon, Noon, Trendyol, Namshi, SACO, Home Centre)",
+    "eCommerce Management and Shopify stores",
+    "Operations and Supply Chain",
+    "Digital Marketing (social, Google Ads, SEO, GEO)",
+    "AI Automation",
+    "Growth Intelligence dashboards"
+  ],
+  "proof": {
+    "clients": ["Tupperware", "Vileda", "BergHOFF", "Wasfaty", "Midas Furniture", "Coup", "GoCare", "Glitter", "Khairah Holding", "Bullion Trading Center", "Givago"],
+    "note": "Only use real numbers that the team has approved. Never invent client results."
+  },
+  "voice": {
+    "tone": "Confident, calm, specific. A senior operator talking to a founder, not a salesperson.",
+    "do": [
+      "Lead with a specific problem or number",
+      "Teach one useful thing per post",
+      "Short lines, plain words",
+      "Talk about the client's growth, not about us"
+    ],
+    "dont": [
+      "No hype words like revolutionary, game-changer, unleash, synergy",
+      "No em dashes and no semicolons",
+      "No fake stats or fake testimonials",
+      "No more than one emoji per paragraph on LinkedIn"
+    ]
+  },
+  "visual_identity": {
+    "colors": {
+      "deep_navy": "#07111D",
+      "slate_teal": "#2E3D45",
+      "brand_teal": "#2092A6",
+      "brand_coral": "#F16241",
+      "mist_blue": "#DCE4EA",
+      "sand_gold": "#C9B48A",
+      "ice_text": "#E9F6F8"
+    },
+    "fonts": {"heading": "Sora (or a light condensed sans, all caps)", "body": "Manrope"},
+    "signature_elements": [
+      "Pill-shaped tag top-left (e.g. STRATEGY, DATA DRIVEN)",
+      "Thin diagonal arrow icon top-right",
+      "Short ALL CAPS headline split over 2 to 3 lines",
+      "Frosted-glass cards for stats and steps",
+      "Cinematic, moody AI photography with soft natural light",
+      "One coral accent per design, used for the key number or CTA"
+    ],
+    "image_style_prompt": "cinematic editorial photography, soft natural window light, muted mist-blue and deep slate palette, subtle sand-gold highlights, shallow depth of field, premium minimal, lots of negative space for text, 4:5 vertical"
+  },
+  "languages": ["English", "Arabic (Egyptian for IG reels, Modern Standard / Gulf-friendly for KSA and UAE)"]
+}
