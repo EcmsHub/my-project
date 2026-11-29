@@ -1,0 +1,49 @@
+{
+ "date": "2026-12-03",
+ "pillar": "Behind the scenes",
+ "format": "IG reel + LinkedIn video",
+ "duration": "30s",
+ "title": "How we audit a listing in 10 minutes",
+ "hook": "10 minutes. One listing.",
+ "script": [
+  {
+   "sec": "0-2",
+   "visual": "Timer starts on screen, hands on keyboard",
+   "vo": "10 minutes. One listing. Here's our checklist.",
+   "text": "10:00"
+  },
+  {
+   "sec": "2-8",
+   "visual": "Phone held up showing the listing",
+   "vo": "First, we look at it on a phone. Never a laptop.",
+   "text": "1. MOBILE FIRST"
+  },
+  {
+   "sec": "8-14",
+   "visual": "Search bar typing a keyword",
+   "vo": "Then we search like a customer. Where does it show up?",
+   "text": "2. SEARCH RANK"
+  },
+  {
+   "sec": "14-20",
+   "visual": "Competitor tabs side by side",
+   "vo": "Price and delivery against the top three sellers.",
+   "text": "3. BUY BOX CHECK"
+  },
+  {
+   "sec": "20-26",
+   "visual": "Scrolling reviews, highlighting a complaint",
+   "vo": "Bad reviews tell you what to fix in the description.",
+   "text": "4. REVIEWS = BRIEF"
+  },
+  {
+   "sec": "26-30",
+   "visual": "Timer stops, team member smiles",
+   "vo": "Want us to do yours? Comment AUDIT.",
+   "text": "COMMENT \"AUDIT\""
+  }
+ ],
+ "caption": "We audit listings every day. This is the 10-minute version.\n\n1. Look at it on a phone\n2. Search like a customer\n3. Check price and delivery against the top 3\n4. Read the bad reviews\n\nSave this and try it on your own listing tonight.\n\nOr comment AUDIT and we'll do it for you.\n\n#amazonseller #noonseller #listingoptimization #ecommercetips #behindthescenes #ecommerceagency #ecommerceksa #ecommerceegypt",
+ "linkedin": "People ask what a listing audit actually is.\n\nHere's ours, in 10 minutes.\n\nWe open it on a phone, because that's where most marketplace shoppers are.\n\nWe search for it like a customer would, with no brand name.\n\nWe line it up against the top three sellers on price and delivery.\n\nThen we read the 1 and 2 star reviews. They are the best brief you will ever get.\n\nWhat's the first thing you check on a listing?",
+ "status": "pending"
+}

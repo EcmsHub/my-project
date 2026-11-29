@@ -1,0 +1,42 @@
+{
+ "date": "2026-12-01",
+ "pillar": "Myth vs reality",
+ "format": "IG reel",
+ "duration": "25s",
+ "title": "Myth: \"Just spend more on ads\"",
+ "hook": "More ads = more sales?",
+ "script": [
+  {
+   "sec": "0-2",
+   "visual": "Founder to camera, slight push-in",
+   "vo": "Your sales are flat, so you double the ad budget.",
+   "text": "MYTH: MORE ADS = MORE SALES"
+  },
+  {
+   "sec": "2-7",
+   "visual": "Screen recording of ads dashboard, cursor on ACoS",
+   "vo": "If the listing doesn't convert, you're paying twice as much to send people to a page that doesn't sell.",
+   "text": "ACoS 38% → 61% (example)"
+  },
+  {
+   "sec": "7-15",
+   "visual": "Split screen, weak listing vs fixed listing",
+   "vo": "Fix the page first. Images, title, price, reviews. Then turn ads up.",
+   "text": "FIX → THEN SCALE"
+  },
+  {
+   "sec": "15-22",
+   "visual": "Founder to camera",
+   "vo": "Ads amplify what's already there. Good or bad.",
+   "text": "ADS ARE A MEGAPHONE"
+  },
+  {
+   "sec": "22-25",
+   "visual": "Logo end card, mist-blue background",
+   "vo": "Comment ACOS for our free calculator.",
+   "text": "COMMENT \"ACOS\""
+  }
+ ],
+ "caption": "Ads don't fix a listing. They amplify it.\n\nIf your conversion rate is low, more budget just means you pay more to lose the same shoppers.\n\nFix the page. Then scale.\n\nComment ACOS and we'll send you our free ACoS calculator.\n\n#amazonppc #amazonads #noonads #ecommercemarketing #acos #sellercentral #amazonsellerksa #ecommerceegypt #اعلانات_امازون",
+ "status": "pending"
+}
