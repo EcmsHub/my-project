@@ -27,7 +27,19 @@
     "Growth Intelligence dashboards"
   ],
   "proof": {
-    "clients": ["Tupperware", "Vileda", "BergHOFF", "Wasfaty", "Midas Furniture", "Coup", "GoCare", "Glitter", "Khairah Holding", "Bullion Trading Center", "Givago"],
+    "clients": [
+      "Tupperware",
+      "Vileda",
+      "BergHOFF",
+      "Wasfaty",
+      "Midas Furniture",
+      "Coup",
+      "GoCare",
+      "Glitter",
+      "Khairah Holding",
+      "Bullion Trading Center",
+      "Givago"
+    ],
     "note": "Only use real numbers that the team has approved. Never invent client results."
   },
   "voice": {
@@ -53,9 +65,15 @@
       "brand_coral": "#F16241",
       "mist_blue": "#DCE4EA",
       "sand_gold": "#C9B48A",
-      "ice_text": "#E9F6F8"
+      "ice_text": "#E9F6F8",
+      "logo_navy": "#0B3A5E",
+      "logo_teal": "#2092A6",
+      "logo_coral": "#F16241"
     },
-    "fonts": {"heading": "Sora (or a light condensed sans, all caps)", "body": "Manrope"},
+    "fonts": {
+      "heading": "Sora (or a light condensed sans, all caps)",
+      "body": "Manrope"
+    },
     "signature_elements": [
       "Pill-shaped tag top-left (e.g. STRATEGY, DATA DRIVEN)",
       "Thin diagonal arrow icon top-right",
@@ -66,5 +84,15 @@
     ],
     "image_style_prompt": "cinematic editorial photography, soft natural window light, muted mist-blue and deep slate palette, subtle sand-gold highlights, shallow depth of field, premium minimal, lots of negative space for text, 4:5 vertical"
   },
-  "languages": ["English", "Arabic (Egyptian for IG reels, Modern Standard / Gulf-friendly for KSA and UAE)"]
+  "languages": [
+    "English",
+    "Arabic (Egyptian for IG reels, Modern Standard / Gulf-friendly for KSA and UAE)"
+  ],
+  "logos": {
+    "stacked_color": "brand/logo-stacked-color.png (light backgrounds)",
+    "stacked_white": "brand/logo-stacked-white.png (dark backgrounds)",
+    "horizontal_white": "brand/logo-horizontal-white.png (dark backgrounds, footers)",
+    "icon": "brand/logo-icon.png (avatar, small marks)"
+  },
+  "tagline": "Scale your business"
 }
