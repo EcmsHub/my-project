@@ -1,0 +1,36 @@
+{
+ "reel": {
+  "scenes": [
+   {
+    "seconds": 3,
+    "tag": "Myth vs reality",
+    "headline": "More ads =\n*more sales?*"
+   },
+   {
+    "seconds": 5,
+    "tag": "Reality",
+    "headline": "Not if the\nlisting\n*doesn't convert.*",
+    "body": "You just pay more to send people to a page that doesn't sell."
+   },
+   {
+    "seconds": 5,
+    "tag": "Fix first",
+    "headline": "Images.\nTitle.\nPrice.\n*Reviews.*",
+    "body": "Fix the page. Then turn ads up."
+   },
+   {
+    "seconds": 4,
+    "tag": "Remember",
+    "headline": "Ads are a\n*megaphone.*",
+    "body": "They amplify what's already there. Good or bad."
+   },
+   {
+    "seconds": 4,
+    "tag": "Free tool",
+    "headline": "Comment\n*ACOS*",
+    "body": "Get our free ACoS calculator."
+   }
+  ]
+ },
+ "id": "2026-12-08-myth-more-ads"
+}

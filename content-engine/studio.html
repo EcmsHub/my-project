@@ -169,6 +169,18 @@ body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset
       bar.appendChild(b); if (i===0){ b.setAttribute("aria-selected","true"); holder.appendChild(make()); }
     });
     box.append(bar, holder);
+    if (p.note) { const n = $("p","meta"); n.append($("b",null,"Note: "), document.createTextNode(p.note)); box.appendChild(n); }
+    if (p.ig || p.li) {
+      const parts = [];
+      if (p.ig && p.ig.type && p.ig.type !== "none") parts.push("Instagram " + p.ig.type + " (" + ((p.ig.media||[]).length) + " file" + (((p.ig.media||[]).length===1)?"":"s") + ")");
+      if (p.linkedin) parts.push("LinkedIn " + (p.li && p.li.image ? "image post" : "text post"));
+      if (parts.length) box.appendChild($("p","meta","Will publish: " + parts.join(" · ")));
+    }
+    if (Array.isArray(p.ig && p.ig.media) && p.ig.media.length > 1) {
+      const links = $("p","meta"); links.appendChild(document.createTextNode("Files: "));
+      p.ig.media.forEach((u,i) => { if (typeof u === "string" && u.startsWith("https://")) { const a = $("a",null,String(i+1)); a.href = u; a.target = "_blank"; a.rel = "noopener"; links.append(a, document.createTextNode(" ")); } });
+      box.appendChild(links);
+    }
     if (p.feedback) { const f = $("div","feedback"); f.append($("b",null,"Your note: "), document.createTextNode(p.feedback)); box.appendChild(f); }
     const meta = $("p","meta"); meta.dataset.uid = p.updated_by || "";
     if (p.updated_at) meta.textContent = "Last update " + new Date(p.updated_at).toLocaleString();

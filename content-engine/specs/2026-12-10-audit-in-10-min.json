@@ -1,0 +1,41 @@
+{
+ "reel": {
+  "scenes": [
+   {
+    "seconds": 3,
+    "tag": "Behind the scenes",
+    "headline": "Audit a listing\nin *10 minutes.*"
+   },
+   {
+    "seconds": 4,
+    "tag": "Step 01",
+    "headline": "Open it on\na *phone.*",
+    "body": "Never a laptop. Most marketplace shoppers are on mobile."
+   },
+   {
+    "seconds": 4,
+    "tag": "Step 02",
+    "headline": "Search like\na *customer.*",
+    "body": "No brand name. Where does it show up?"
+   },
+   {
+    "seconds": 4,
+    "tag": "Step 03",
+    "headline": "Check the\n*top 3.*",
+    "body": "Price and delivery against the best sellers."
+   },
+   {
+    "seconds": 4,
+    "tag": "Step 04",
+    "headline": "Read the\n*bad reviews.*",
+    "body": "They are the best brief you will ever get."
+   },
+   {
+    "seconds": 4,
+    "tag": "Free audit",
+    "headline": "Want us to\ndo yours?\nComment *AUDIT*"
+   }
+  ]
+ },
+ "id": "2026-12-10-audit-in-10-min"
+}

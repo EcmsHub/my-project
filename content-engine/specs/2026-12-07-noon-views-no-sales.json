@@ -1,0 +1,45 @@
+{
+ "slides": [
+  {
+   "tag": "Listing doctor",
+   "headline": "Views but\n*no sales?*",
+   "body": "5 fixes for your Noon listing. Save this before your next sale."
+  },
+  {
+   "tag": "Fix 01",
+   "num": "01",
+   "headline": "Main\nimage",
+   "body": "Product fills 85% of the frame. White background. No text. It has to sell on a phone screen."
+  },
+  {
+   "tag": "Fix 02",
+   "num": "02",
+   "headline": "Title",
+   "body": "Brand, product, key spec, size. Search words first, adjectives never."
+  },
+  {
+   "tag": "Fix 03",
+   "num": "03",
+   "headline": "Price\ngap",
+   "body": "A few percent above the buy box winner and shoppers notice. Check it daily."
+  },
+  {
+   "tag": "Fix 04",
+   "num": "04",
+   "headline": "Reviews",
+   "body": "Under 10 ratings, most people scroll on. Use Noon's review programs early."
+  },
+  {
+   "tag": "Fix 05",
+   "num": "05",
+   "headline": "Delivery",
+   "body": "\"Get it tomorrow\" beats \"3 to 5 days\". Fulfilled by Noon changes conversion."
+  },
+  {
+   "tag": "Free audit",
+   "headline": "Want us to\n*check yours?*",
+   "cta": "Comment *AUDIT* and we'll review one listing for free."
+  }
+ ],
+ "id": "2026-12-07-noon-views-no-sales"
+}
