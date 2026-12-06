@@ -1,0 +1,46 @@
+{
+ "id": "v2-2026-12-08-myth-more-ads",
+ "reel": {
+  "scenes": [
+   {
+    "clip": "../stock/v7568746.mp4",
+    "start": 1,
+    "seconds": 3.2,
+    "tag": "Myth vs reality",
+    "headline": "More ads =\n*more sales?*"
+   },
+   {
+    "clip": "../stock/v6347113.mp4",
+    "start": 2,
+    "seconds": 4.2,
+    "tag": "Reality",
+    "headline": "Not if the\nlisting *doesn't\nconvert.*",
+    "body": "You pay more to send shoppers to a page that doesn't sell."
+   },
+   {
+    "clip": "../stock/v7854907.mp4",
+    "start": 1,
+    "seconds": 4.2,
+    "tag": "Fix first",
+    "headline": "Images. Title.\nPrice. *Reviews.*",
+    "body": "Fix the page. Then turn ads up."
+   },
+   {
+    "clip": "../stock/v7854922.mp4",
+    "start": 1,
+    "seconds": 4,
+    "tag": "Remember",
+    "headline": "Ads are a\n*megaphone.*",
+    "body": "They amplify what's already there. Good or bad."
+   },
+   {
+    "clip": "../stock/v6170327.mp4",
+    "start": 1,
+    "seconds": 4,
+    "tag": "Free tool",
+    "headline": "Comment\n*ACOS*",
+    "body": "Get our free ACoS calculator."
+   }
+  ]
+ }
+}

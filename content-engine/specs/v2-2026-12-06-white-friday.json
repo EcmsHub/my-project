@@ -1,0 +1,27 @@
+{
+ "id": "v2-2026-12-06-white-friday",
+ "slides": [
+  {
+   "layout": "glass-list",
+   "photo": "../stock/p5860937.jpg",
+   "tag": "Market pulse",
+   "headline": "3 things\n*White Friday*\ntaught us",
+   "body": "What separated the brands that grew from the ones that didn't.",
+   "items": [
+    {
+     "title": "Stock checked in early",
+     "text": "Not shipped. Checked in. Out of stock on day two meant losing the buy box."
+    },
+    {
+     "title": "Bundles beat deep discounts",
+     "text": "Same sales, much healthier margin."
+    },
+    {
+     "title": "Ads started a week early",
+     "text": "The last 48 hours cost the most."
+    }
+   ],
+   "cta": "PLANNING RAMADAN?"
+  }
+ ]
+}
