@@ -1,0 +1,27 @@
+{
+ "id": "2026-12-16-90-days-with-ecomshub",
+ "slides": [
+  {
+   "layout": "glass-list",
+   "photo": "../stock/p6994262.jpg",
+   "tag": "How we work",
+   "headline": "Your first\n*90 days*\nwith us",
+   "body": "No long onboarding. Work starts in week one.",
+   "items": [
+    {
+     "title": "Days 1 to 14: audit",
+     "text": "Every listing, price, ad and stock level checked against the top competitors."
+    },
+    {
+     "title": "Days 15 to 45: fix",
+     "text": "Images, titles, content and pricing rebuilt where they leak sales."
+    },
+    {
+     "title": "Days 46 to 90: scale",
+     "text": "Ads, stock planning and new marketplaces, reported every week."
+    }
+   ],
+   "cta": "BOOK A FREE CALL"
+  }
+ ]
+}

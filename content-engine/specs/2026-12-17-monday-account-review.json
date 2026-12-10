@@ -1,0 +1,53 @@
+{
+ "id": "2026-12-17-monday-account-review",
+ "reel": {
+  "scenes": [
+   {
+    "clip": "../stock/v8125750.mp4",
+    "start": 2,
+    "seconds": 3.2,
+    "tag": "Behind the scenes",
+    "headline": "Our Monday\n*account review.*"
+   },
+   {
+    "clip": "../stock/v7252690.mp4",
+    "start": 6,
+    "seconds": 4,
+    "tag": "Step 01",
+    "headline": "Sales vs\n*last week.*",
+    "body": "Every SKU, every marketplace."
+   },
+   {
+    "clip": "../stock/v6170327.mp4",
+    "start": 3,
+    "seconds": 4,
+    "tag": "Step 02",
+    "headline": "Buy box and\n*stock levels.*",
+    "body": "Who is winning, and what runs out next."
+   },
+   {
+    "clip": "../stock/v7854922.mp4",
+    "start": 4,
+    "seconds": 4,
+    "tag": "Step 03",
+    "headline": "Cut ads that\n*don't sell.*",
+    "body": "Budget moves to what converts."
+   },
+   {
+    "clip": "../stock/v6339896.mp4",
+    "start": 1,
+    "seconds": 4,
+    "tag": "Step 04",
+    "headline": "One page\nfor the *client.*",
+    "body": "What changed, and what we do next."
+   },
+   {
+    "clip": "../stock/v8484887.mp4",
+    "start": 8,
+    "seconds": 4,
+    "tag": "Your brand",
+    "headline": "Want this\nevery week?\n*Comment REVIEW*"
+   }
+  ]
+ }
+}

@@ -1,0 +1,59 @@
+{
+ "id": "2026-12-14-returns-account-health",
+ "slides": [
+  {
+   "layout": "hero",
+   "photo": "../stock/p6347564.jpg",
+   "tag": "Account health",
+   "headline": "Returns season\nis *here.*",
+   "body": "After the big sales, returns and reviews pile up. 5 checks before they hurt your account."
+  },
+  {
+   "layout": "split",
+   "photo": "../stock/p7801865.jpg",
+   "tag": "Check 01",
+   "num": "01",
+   "headline": "Read every\nreturn reason",
+   "body": "Wrong size, damaged, not as described. Each one tells you what to fix."
+  },
+  {
+   "layout": "split",
+   "photo": "../stock/p6995147.jpg",
+   "tag": "Check 02",
+   "num": "02",
+   "headline": "Fix the\nlisting fast",
+   "body": "If \"not as described\" keeps coming back, change the images and bullets this week."
+  },
+  {
+   "layout": "split",
+   "photo": "../stock/p6214478.jpg",
+   "tag": "Check 03",
+   "num": "03",
+   "headline": "Watch your\nrates weekly",
+   "body": "Order defect and dissatisfaction rates. Check them every week, not when they turn red."
+  },
+  {
+   "layout": "split",
+   "photo": "../stock/p6969895.jpg",
+   "tag": "Check 04",
+   "num": "04",
+   "headline": "Answer\nevery review",
+   "body": "A calm reply under a bad review sells to the next shopper who reads it."
+  },
+  {
+   "layout": "split",
+   "photo": "../stock/p7289731.jpg",
+   "tag": "Check 05",
+   "num": "05",
+   "headline": "Check the\npackaging",
+   "body": "Damaged-in-transit returns are a packaging problem, not a product problem."
+  },
+  {
+   "layout": "cta",
+   "photo": "../stock/p6347570.jpg",
+   "tag": "Free check",
+   "headline": "Want us to check\n*your account?*",
+   "cta": "Comment HEALTH"
+  }
+ ]
+}

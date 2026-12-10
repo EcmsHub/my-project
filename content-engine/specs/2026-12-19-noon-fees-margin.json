@@ -1,0 +1,51 @@
+{
+ "id": "2026-12-19-noon-fees-margin",
+ "slides": [
+  {
+   "layout": "hero",
+   "photo": "../stock/p7363147.jpg",
+   "tag": "Margin check",
+   "headline": "The fees that\nquietly eat\n*your margin.*",
+   "body": "On noon, the referral fee is only the start."
+  },
+  {
+   "layout": "stat",
+   "photo": "../stock/p6994262.jpg",
+   "tag": "Why now",
+   "stat": "2x",
+   "headline": "Fee changes in\nthree weeks",
+   "body": "One seller tool tracked noon changing rates twice. A price sheet kept by hand falls behind fast."
+  },
+  {
+   "layout": "split",
+   "photo": "../stock/p6348050.jpg",
+   "tag": "Fee 01",
+   "num": "01",
+   "headline": "Storage on\nunsellable stock",
+   "body": "Non-saleable stock held over 30 days is charged by volume."
+  },
+  {
+   "layout": "split",
+   "photo": "../stock/p6994165.jpg",
+   "tag": "Fee 02",
+   "num": "02",
+   "headline": "Return\nadmin fees",
+   "body": "Returns for reasons the seller controls carry a fee. Fix the reasons, cut the fee."
+  },
+  {
+   "layout": "split",
+   "photo": "../stock/p6170408.jpg",
+   "tag": "Fee 03",
+   "num": "03",
+   "headline": "Removal\ndeadlines",
+   "body": "Miss the monthly removal cutoff and aged stock keeps charging."
+  },
+  {
+   "layout": "cta",
+   "photo": "../stock/p5860937.jpg",
+   "tag": "Free checklist",
+   "headline": "Get our\n*noon fee checklist*",
+   "cta": "Comment FEES"
+  }
+ ]
+}

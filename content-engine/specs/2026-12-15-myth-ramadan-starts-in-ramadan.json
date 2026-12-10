@@ -1,0 +1,46 @@
+{
+ "id": "2026-12-15-myth-ramadan-starts-in-ramadan",
+ "reel": {
+  "scenes": [
+   {
+    "clip": "../stock/v8484887.mp4",
+    "start": 2,
+    "seconds": 3.2,
+    "tag": "Myth vs reality",
+    "headline": "Ramadan sales\nstart in\n*Ramadan?*"
+   },
+   {
+    "clip": "../stock/v7252690.mp4",
+    "start": 2,
+    "seconds": 4,
+    "tag": "Reality",
+    "headline": "They start in\n*January.*",
+    "body": "In Saudi, the pre-Ramadan season starts mid-January."
+   },
+   {
+    "clip": "../stock/v6342201.mp4",
+    "start": 1,
+    "seconds": 4,
+    "tag": "Stock",
+    "headline": "Order it\n*now.*",
+    "body": "Imported stock needs weeks to clear and check in."
+   },
+   {
+    "clip": "../stock/v7854922.mp4",
+    "start": 2,
+    "seconds": 4,
+    "tag": "Ads",
+    "headline": "Go live\n*before* the peak.",
+    "body": "So campaigns learn while clicks are still cheap."
+   },
+   {
+    "clip": "../stock/v6170327.mp4",
+    "start": 1,
+    "seconds": 4,
+    "tag": "Free planner",
+    "headline": "Comment\n*PLAN*",
+    "body": "Get the full Ramadan 2027 timeline."
+   }
+  ]
+ }
+}
