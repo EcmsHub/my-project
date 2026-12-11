@@ -1,0 +1,257 @@
+<title>خطة المحتوى الجديدة</title>
+<meta name="claude:search" content="Arabic content strategy page for an eCommerce marketplace agency. Shows research on competitors and which Instagram reel formats go viral, a bar chart of real view counts, the latest marketplace updates, eight new non-salesy content concepts with hooks, scripts, captions and filming notes, and a guide to marketplace photo and video types.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&family=Sora:wght@300;600&display=swap">
+<style>
+/* VOICE work: a strategy brief for the founder, scanned and acted on
+   IDEA an editor's research file: finding first, evidence, then the ideas as shot cards
+   PICTURE horizontal bars of real reel views by format (log scale), agency tips at the bottom
+   COLOUR white / deep navy night, ink navy, teal for evidence, coral for the winning formats, sand for labels
+   TYPE IBM Plex Sans Arabic 700 + 400, Sora for figures
+   LAYOUT laptop: title and verdict across the top, chart full width under it; phone: title, verdict, chart, then sections stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#07111D);--ink:light-dark(#0B1A26,#E9F6F8);--soft:light-dark(#4F6170,#9AB0BE);--line:light-dark(#DCE4EA,#22364A);--panel:light-dark(#F3F7FA,#0E1C29);--teal:light-dark(#1C7F91,#3DB3C7);--coral:light-dark(#D9512F,#F16241);--sand:light-dark(#8A7347,#C9B48A);--band:light-dark(#07111D,#0E1C29)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{direction:rtl;background:var(--bg);color:var(--ink);font:16.5px/1.75 "IBM Plex Sans Arabic",Tahoma,system-ui,sans-serif;margin:0;overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+.hero{background:var(--band);color:#E9F6F8;margin-top:calc(-1*env(safe-area-inset-top,0px));padding-top:calc(env(safe-area-inset-top,0px) + 3rem)}
+h1{font-size:clamp(32px,4.6vw,50px);line-height:1.15;margin:0 0 14px;letter-spacing:-.01em}
+h2{font-size:clamp(24px,2.8vw,32px);line-height:1.3;margin:0 0 10px}
+h3{font-size:20px;line-height:1.4;margin:0 0 6px}
+p{margin:0 0 12px;max-width:70ch}
+.lede{font-size:19px;color:#C8DCE4;max-width:62ch}
+.lede b{color:#F16241}
+.chart{margin-top:28px;display:grid;gap:10px}
+.row{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 6.5em;gap:14px;align-items:center}
+.row .lab{font-size:15px;line-height:1.35}
+.row .lab small{display:block;color:#8FA9B7;font-size:13px}
+.track{height:26px;background:rgba(255,255,255,.06);border-radius:4px;overflow:hidden}
+.bar{height:100%;border-radius:4px;background:#3DB3C7}
+.bar.hot{background:#F16241}
+.bar.low{background:#5B6F7C}
+.val{font:600 16px "Sora",sans-serif;white-space:nowrap;text-align:left;direction:ltr}
+.note{font-size:13px;color:#8FA9B7;margin-top:10px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:18px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.k{color:var(--sand);font-weight:700;font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:right;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--soft);font-weight:500;font-size:14px}
+.scroll{overflow-x:auto}
+a{color:var(--teal)}
+.idea{border:1px solid var(--line);border-radius:16px;overflow:hidden;background:var(--bg)}
+.idea header{display:flex;gap:14px;align-items:baseline;flex-wrap:wrap;padding:18px 20px;background:var(--panel);border-bottom:1px solid var(--line)}
+.idea header .n{font:300 34px/1 "Sora",sans-serif;color:var(--coral)}
+.idea header h3{margin:0;flex:1 1 220px}
+.tag{font-size:13px;border:1px solid var(--line);border-radius:999px;padding:2px 12px;color:var(--soft);white-space:nowrap}
+.ib{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:0}
+.ib>div{padding:16px 20px;border-bottom:1px solid var(--line)}
+.ib>div:nth-child(odd){border-left:1px solid var(--line)}
+.ib .full{grid-column:1/-1;border-left:0}
+.hook{font-size:19px;font-weight:700;line-height:1.5}
+.hook span{display:block;font:600 16px/1.5 "Sora",sans-serif;direction:ltr;text-align:left;color:var(--soft)}
+ol.beats{margin:0;padding-right:20px}
+ol.beats li{margin-bottom:6px}
+.cap{white-space:pre-line;font-size:15px;background:var(--panel);border-radius:10px;padding:12px 14px}
+.cap.en{direction:ltr;text-align:left;font-family:"Sora",sans-serif;font-size:14px;line-height:1.65}
+.ideas{display:grid;gap:22px}
+.types{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.types .card h3{font-size:17px}
+.sw{display:inline-block;width:46px;height:58px;border-radius:6px;margin-bottom:8px;border:1px solid var(--line)}
+.next li{margin-bottom:8px}
+@media(max-width:700px){.row{grid-template-columns:minmax(0,1fr) 5.5em}.row .track{grid-column:1/-1;grid-row:2}.ib{grid-template-columns:1fr}.ib>div:nth-child(odd){border-left:0}}
+</style>
+
+<section class="band hero">
+ <div class="wrap">
+  <h1>محتوى بيتشاف، مش محتوى بيبيع</h1>
+  <p class="lede">بحثت في ريلز السوق دلوقتي: ريلز الوكالات اللي بتقول "٥ نصايح" أو "إحنا بنساعدك" بتجيب <b>أقل من ٥٠٠ مشاهدة</b>. اللي بيكسر الدنيا هو المحتوى اللي بيعلّم مهارة بإيدك، أو بيحكي قصة، أو بيوريك مكان ما حدش شافه. الخطة دي مبنية على الأرقام دي.</p>
+  <div class="chart" id="chart"></div>
+  <p class="note">مشاهدات حقيقية لريلز إنستجرام في نفس المجال (آخر سنة)، جمعتها في ١١ ديسمبر ٢٠٢٦. المقياس لوغاريتمي علشان الأرقام الصغيرة تبان.</p>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>المنافسين: كلهم بيقولوا نفس الكلام</h2>
+  <p>الوكالات اللي في الإمارات والسعودية بتشتغل على أمازون ونون بتبيع نفس الخدمة، ومحتواها كله عن الخدمة نفسها. ده بالظبط الفراغ اللي هندخل منه.</p>
+  <div class="scroll"><table>
+   <thead><tr><th>المنافس</th><th>بيعمل إيه</th><th>السعر المعلن</th><th>محتواه</th></tr></thead>
+   <tbody>
+    <tr><td><b>Noon Guru</b></td><td>إدارة أمازون ونون في الإمارات والسعودية، ضريبة، مخزون</td><td>من ٢٠٠ دولار في الشهر</td><td>عروض خدمة وأسعار</td></tr>
+    <tr><td><b>Adviciya</b></td><td>حسابات نون وأمازون وإعلاناتهم، من دبي</td><td>غير معلن</td><td>شرح خدمات</td></tr>
+    <tr><td><b>AlCaz Media</b></td><td>إعلانات أمازون ونون وجوجل وميتا، ومحتوى المنتجات</td><td>ميزانية من ٣٠ ألف درهم</td><td>نتائج وإعلانات</td></tr>
+    <tr><td><b>Digital Links</b></td><td>SEO وصفحات منتجات أمازون ونون</td><td>غير معلن</td><td>مقالات SEO</td></tr>
+    <tr><td><b>Chain Reaction</b></td><td>إعلانات أمازون وصفحات المتاجر</td><td>غير معلن</td><td>شرح خدمات</td></tr>
+    <tr><td><b>Orange MonkE</b></td><td>إعلانات أمازون</td><td>غير معلن</td><td>شرح خدمات</td></tr>
+   </tbody>
+  </table></div>
+  <p class="note" style="color:var(--soft)">المصدر: قائمة Growaxis لوكالات التجارة الإلكترونية في السعودية والإمارات، نوفمبر ٢٠٢٦.</p>
+
+  <h3 style="margin-top:26px">المنافس الحقيقي على الانتباه مش وكالة</h3>
+  <div class="grid2">
+   <div class="card"><div class="k">صناع محتوى قصص</div><p><a href="https://www.instagram.com/reel/DaFYjB9ozAX/">traderattan</a> و <a href="https://www.instagram.com/reel/DcdeuxtgYdm/">fi.freedomtoday</a>: قصص مؤسسين بالعربي، من ٥ آلاف لـ ٩ آلاف مشاهدة للريل.</p></div>
+   <div class="card"><div class="k">صناع محتوى تعليمي</div><p><a href="https://www.instagram.com/reel/DdaJR3HuWC6/">madrilfinds</a>: شخص حقيقي بيشرح خطوات البيع على أمازون، من ٢ لـ ٧ آلاف مشاهدة.</p></div>
+   <div class="card"><div class="k">المنصات نفسها</div><p><a href="https://www.instagram.com/reel/DgdEAyhya6E/">amazonglobalselling</a> و noon_uae: نصايح رسمية، من ٣٠٠ لـ ٣ آلاف مشاهدة.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="background:var(--panel)">
+ <div class="wrap">
+  <h2>إيه اللي بيعمل فايرال، وإيه اللي هناخده منه</h2>
+  <div class="grid2">
+   <div class="card"><div class="k">مهارة تتعمل بالموبايل</div><h3>٨٢١ ألف مشاهدة</h3><p><a href="https://www.instagram.com/reel/DgDUvs4taUV/">حيل تصوير بالموبايل</a>. الناس بتحفظ وتبعت أي حاجة تقدر تجربها بنفسها النهارده.</p><p><b>هناخد منه:</b> سلسلة تصوير منتجات للماركت بليس بالموبايل وحاجات البيت.</p></div>
+   <div class="card"><div class="k">مكان محدش شافه</div><h3>٣٣٥ ألف مشاهدة</h3><p><a href="https://www.instagram.com/reel/DcETDhSMFKL/">محل مرتجعات أمازون</a>. فضول + منتجات حقيقية + حاجة غريبة.</p><p><b>هناخد منه:</b> "تشريح المرتجع" وجولات في المخازن.</p></div>
+   <div class="card"><div class="k">وعد بسيط وسريع</div><h3>٨٢ ألف مشاهدة</h3><p><a href="https://www.instagram.com/reel/DS2Nqjfj7-f/">رخصة تجارة إلكترونية بسرعة</a>. مشكلة واحدة واضحة وحلها في جملة.</p><p><b>هناخد منه:</b> هوكات فيها رقم أو مدة محددة.</p></div>
+   <div class="card"><div class="k">خبر عن ناس معروفة</div><h3>٢٠ ألف مشاهدة</h3><p><a href="https://www.instagram.com/reel/DghcJ4Wh7gp/">محمد العبار ونون في القاهرة</a>. أخبار المنصات والوجوه اللي وراها.</p><p><b>هناخد منه:</b> "خبر الأسبوع في دقيقة" بوجه من الفريق.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>آخر التحديثات اللي لازم نتكلم عنها</h2>
+  <div class="grid2">
+   <div class="card"><div class="k">الذكاء الاصطناعي بقى بيشتري</div><p>أمازون غيّرت اسم Rufus لـ <b>Alexa for Shopping</b> في مايو ٢٠٢٦. وثيقة داخلية نشرتها رويترز في ١٣ نوفمبر قالت حوالي ٨٣ مليون بحث في الأسبوع (أمازون بتقول الرقم قديم). يعني صفحة المنتج بقت بتتكتب لمساعد ذكي كمان، مش لإنسان بس.</p></div>
+   <div class="card"><div class="k">ضغط على الأسعار</div><p>منتجات <b>Amazon Haul</b> الرخيصة بقت بتظهر في نتايج البحث العادية، وعملاؤها زادوا حوالي ٣٥٠٪ في سنة (Adweek، ١٨ نوفمبر). البراندات لازم تبيع قيمة مش سعر.</p></div>
+   <div class="card"><div class="k">رمضان ٢٠٢٧ بيبدأ بدري</div><p>المتسوقين في الإمارات هيخططوا بدري ويشتروا سلة أصغر (Worldpanel عن طريق خليج تايمز). وموسم ما قبل رمضان في السعودية متوقع يبدأ حوالي ١٥ يناير.</p></div>
+   <div class="card"><div class="k">رسوم نون بتتغير</div><p>موقع أدوات للبائعين رصد تغيير رسوم نون مرتين في ٣ أسابيع، منها رسوم تخزين المخزون اللي مش قابل للبيع ورسوم المرتجعات. لازم نراجع جدول نون الرسمي قبل أي بوست عنها.</p></div>
+  </div>
+ </div>
+</section>
+
+<section class="band" style="background:var(--panel)">
+ <div class="wrap">
+  <h2>٨ أفكار جديدة، ولا واحدة فيها "احجز مكالمة"</h2>
+  <p>كل فكرة سلسلة تتكرر كل أسبوع، علشان الناس تستناها. البيع بييجي من الثقة، مش من الإعلان.</p>
+  <div class="ideas" id="ideas"></div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="wrap">
+  <h2>أنواع صور وفيديو الماركت بليس (ودي محتوى لوحدها)</h2>
+  <p>كل نوع من دول ينفع يبقى بوست "قبل وبعد" أو ريل تعليمي من سلسلة استوديو الموبايل.</p>
+  <div class="types" id="types"></div>
+ </div>
+</section>
+
+<section class="band" style="background:var(--panel)">
+ <div class="wrap">
+  <h2>نبدأ إزاي</h2>
+  <ol class="next">
+   <li><b>اختاري ٣ أفكار</b> نبدأ بيها الأسبوع الجاي. اقتراحي: استوديو الموبايل، نسأل ألكسا، وتشريح المرتجع.</li>
+   <li><b>ساعة تصوير في الأسبوع</b> بالموبايل: إيدين حد من الفريق، و٣ أو ٤ منتجات من عملاء موافقين، وطاولة جنب شباك. أنا هكتب لكل فيديو شوت ليست بالثانية.</li>
+   <li><b>وش واحد من الفريق</b> للأفكار اللي محتاجة كلام (الخبر، ألكسا). نفس الشخص كل مرة علشان الناس تعرفه.</li>
+   <li><b>إذن مكتوب من العملاء</b> قبل ما نصوّر منتجاتهم أو نحكي قصصهم.</li>
+  </ol>
+ </div>
+</section>
+
+<script>
+{
+const rows=[
+ ["حيل تصوير بالموبايل","realorob · مهارة",821573,"hot"],
+ ["محل مرتجعات أمازون","x20 · مكان",335206,"hot"],
+ ["رخصة تجارة إلكترونية سريعة","easyaccess.ae · وعد بسيط",81975,"hot"],
+ ["العبار ونون في القاهرة","smashibusiness · خبر",20343,""],
+ ["قصة متجر بالعربي","traderattan · قصة",9172,""],
+ ["تغليف طلبات POV","dearicamarie · كواليس",3922,""],
+ ["نصايح أمازون الرسمية","amazonglobalselling",717,"low"],
+ ["ريل وكالة: نحن نساعدك","ecommaco",414,"low"],
+ ["ريل وكالة: عرض مجاني","digitalavengersteam",170,"low"]
+];
+const max=Math.log10(1e6);
+document.getElementById("chart").innerHTML=rows.map(r=>{
+ const w=Math.max(2,Math.log10(r[2])/max*100);
+ return `<div class="row"><div class="lab">${r[0]}<small>${r[1]}</small></div><div class="track"><div class="bar ${r[3]}" style="width:${w.toFixed(1)}%"></div></div><div class="val">${r[2].toLocaleString("en-US")}</div></div>`;
+}).join("");
+
+const ideas=[
+ {t:"استوديو الموبايل",f:"ريل أسبوعي · ٢٠ إلى ٣٠ ثانية",why:"نفس شكل حيل التصوير اللي جابت ٨٢١ ألف، بس مخصوصة لصور الماركت بليس. محدش من الوكالات بيعملها.",
+  hook:"صورة المنتج دي اتصورت بموبايل وورقة A4",hen:"This main image was shot on a phone and a sheet of A4",
+  beats:["٠ لـ ٢ ث: الصورة النهائية على صفحة نون، وبعدين نقلب الكاميرا على الإعداد الحقيقي","٢ لـ ١٠ ث: ورقة بيضا منحنية ورا المنتج، والشباك جنب، وكرتونة تعكس النور","١٠ لـ ١٨ ث: زاوية الموبايل، والمنتج مالي ٨٥٪ من الكادر","١٨ لـ ٢٥ ث: قبل وبعد جنب بعض على شاشة موبايل","آخر ثانيتين: احفظ الفيديو لتصويرتك الجاية"],
+  film:"من فوق وإيدين بس، إيقاع سريع، صوت الحاجات الحقيقية (ASMR). نور طبيعي جنب شباك.",
+  pics:"صورة رئيسية بخلفية بيضا، وصورة المنتج في الإيد علشان الحجم.",
+  cen:"This main image was shot on a phone, a sheet of A4 and one window.\n\nMarketplaces want the product to fill about 85% of a white frame. You don't need a studio for that.\n\nSave this for your next product shoot.",
+  car:"الصورة دي اتصورت بموبايل وورقة A4 وشباك.\nالمنتج لازم يملا حوالي ٨٥٪ من الكادر على خلفية بيضا. مش محتاج استوديو.\nاحفظ الفيديو لتصويرتك الجاية."},
+ {t:"نسأل ألكسا عن منتجك",f:"ريل · ٣٠ ثانية · وش من الفريق",why:"المساعد الذكي بيجاوب الزباين من صفحة المنتج والتقييمات. أخبار ديسمبر بتقول عشرات الملايين من الأسئلة في الأسبوع. محدش بيشرح ده بالعربي.",
+  hook:"سألنا الذكاء الاصطناعي بتاع أمازون عن منتج، وجاوب غلط",hen:"We asked Amazon's AI about a product. It got it wrong.",
+  beats:["٠ لـ ٣ ث: تسجيل شاشة لسؤال: ده ينفع في غسالة الأطباق؟","٣ لـ ١٠ ث: الإجابة: مش متأكد. وش الفريق بيبص للكاميرا","١٠ لـ ٢٠ ث: نفتح الصفحة: المعلومة مش مكتوبة في أي حتة","٢٠ لـ ٢٨ ث: نضيف سطر واحد في البوينتس، ونسأل تاني","آخر ثانيتين: الزبون الجاي ممكن يكون روبوت"],
+  film:"تسجيل شاشة موبايل حقيقي + وش في الركن (green screen في CapCut). استخدموا منتج عميل موافق أو منتج عام من غير اسم براند ظاهر.",
+  pics:"صورة إنفوجرافيك بالمواصفات علشان المساعد والزبون يلاقوا الإجابة.",
+  cen:"We asked Amazon's shopping AI a simple question about a product.\n\nIt couldn't answer, because the listing never said.\n\nThe next shopper reading your listing might be a bot. Write for it too.",
+  car:"سألنا الذكاء الاصطناعي بتاع أمازون سؤال بسيط عن منتج، ومعرفش يجاوب، لأن الصفحة مكتوب فيها ده أصلاً.\nالزبون الجاي ممكن يكون روبوت. اكتب له هو كمان."},
+ {t:"تشريح المرتجع",f:"ريل أسبوعي · ٢٠ ثانية",why:"ريل محل المرتجعات جاب ٣٣٥ ألف. الفضول على المرتجعات كبير، وإحنا عندنا الجزء اللي محدش عارفه: ليه رجع.",
+  hook:"المنتج ده رجع ٤٠ مرة. السبب مش في المنتج",hen:"This product came back 40 times. The product wasn't the problem.",
+  beats:["٠ لـ ٢ ث: فتح كرتونة مرتجع، والسبب مكتوب: مش زي الوصف","٢ لـ ٨ ث: نوري الصورة اللي خلت الناس فاكرة إنه أكبر","٨ لـ ١٦ ث: الصورة الجديدة جنب مسطرة أو إيد","١٦ لـ ٢٠ ث: كل مرتجع وراه حكاية"],
+  film:"أوفر هيد على طاولة، سكين كرتونة، صوت شريط اللزق. الأرقام لازم تكون حقيقية من عميل موافق، أو نقول «مثال» على الشاشة.",
+  pics:"صورة مقارنة حجم، وصورة «إيه اللي جوه العلبة».",
+  cen:"Every return has a story.\n\nThis one: shoppers thought it was bigger. The photos never showed scale.\n\nOne new image with a hand in it fixed it.",
+  car:"كل مرتجع وراه حكاية.\nالمرة دي: الناس فاكرة المنتج أكبر، لأن الصور ما بينتش الحجم.\nصورة واحدة فيها إيد حلّت المشكلة."},
+ {t:"المتسوق السري",f:"ريل · ٤٥ ثانية · قصة",why:"شكل القصة والتقييم من ١٠ بيشد الزباين والبائعين مع بعض.",
+  hook:"طلبنا من براند على نون، وقيّمنا التجربة من ١٠",hen:"We ordered from a brand on noon and scored the whole experience out of 10",
+  beats:["٠ لـ ٣ ث: البحث على الموبايل، وأول نتيجة","٣ لـ ١٥ ث: تقييم الصفحة: الصور، العنوان، السعر","١٥ لـ ٣٠ ث: التوصيل والتغليف وفتح العلبة","٣٠ لـ ٤٠ ث: الدرجة النهائية، وحاجة واحدة كانت هتخليها ١٠","آخر ثواني: عايز نقيّم براند تاني؟ اكتبه في الكومنتات"],
+  film:"لقطات حقيقية بالموبايل من الطلب للباب. براندات عملاءنا بإذن، أو تقييم إيجابي لبراندات تانية من غير تجريح.",
+  pics:"صور lifestyle وفيديو الصفحة نفسها.",
+  cen:"We ordered from a brand on noon and scored the whole journey.\n\nSearch, listing, delivery, unboxing.\n\nOne thing stood between this and a 10. Watch to the end.",
+  car:"طلبنا من براند على نون وقيّمنا الرحلة كلها: البحث، والصفحة، والتوصيل، وفتح العلبة.\nحاجة واحدة بس كانت هتخليها ١٠. استنى للآخر."},
+ {t:"السوق ولا نون؟",f:"ريل · لقاءات في الشارع",why:"اللقاءات في الشارع شكل محبوب جداً في المنطقة، وولا وكالة عملته عن التجارة الإلكترونية.",
+  hook:"نفس المنتج: ٩٠ جنيه في السوق، كام على نون؟",hen:"Same product: one price at the souq. What does it cost online?",
+  beats:["٠ لـ ٣ ث: المنتج في إيد بياع في سوق شعبي","٣ لـ ١٥ ث: نسأل ناس: بتشتري ده منين وليه؟","١٥ لـ ٢٥ ث: نفس المنتج على الموبايل: السعر والتوصيل","٢٥ لـ ٣٠ ث: الناس بتدفع زيادة علشان إيه؟ الراحة ولا الثقة؟"],
+  film:"مايك لاسلكي صغير، وش من الفريق، الأسعار الحقيقية يوم التصوير. خان الخليلي، أو العتبة، أو ديرة، أو البطحاء.",
+  pics:"صورة المنتج في مكانه الحقيقي (lifestyle).",
+  cen:"Same product, two prices: the souq and the app.\n\nWe asked shoppers which one they'd pick and why.\n\nThe answer wasn't price.",
+  car:"نفس المنتج بسعرين: السوق والأبلكيشن.\nسألنا الناس هيختاروا إيه وليه.\nالإجابة ماكانتش السعر."},
+ {t:"قصة براند في ٦٠ ثانية",f:"ريل شهري · بالعربي",why:"قصص المؤسسين بالعربي بتجيب من ٥ لـ ٩ آلاف مشاهدة، أعلى بكتير من أي محتوى وكالة.",
+  hook:"بدأت بمنتج واحد من البيت. النهارده على ٣ منصات",hen:"Started with one product at home. Now on three marketplaces.",
+  beats:["٠ لـ ٣ ث: صورة قديمة من البداية","٣ لـ ٢٠ ث: المؤسس بيحكي أصعب لحظة","٢٠ لـ ٤٥ ث: اللحظة اللي اتغير فيها كل حاجة","٤٥ لـ ٦٠ ث: النهارده فين، ونصيحة لنفسه زمان"],
+  film:"لقاء قصير بإضاءة شباك، ولقطات من المخزن والمنتج. بإذن مكتوب من العميل، وأرقام هو موافق عليها بس.",
+  pics:"صورة المؤسس مع المنتج، تنفع بعدين في A+ Content.",
+  cen:"He started with one product, packed at home.\n\nToday it's on three marketplaces.\n\nThe moment it changed wasn't an ad. Hear it from him.",
+  car:"بدأ بمنتج واحد بيتغلف في البيت.\nالنهارده موجود على ٣ منصات.\nاللحظة اللي غيرت كل حاجة ماكانتش إعلان. اسمعها منه."},
+ {t:"ترجمة غلط",f:"كاروسيل أو ريل · كوميدي",why:"حاجة خاصة بمنطقتنا بس، ومضحكة وبتتبعت. الترجمة الحرفية للعربي على المنصات مشكلة حقيقية.",
+  hook:"اللي كتب العنوان ده بالعربي محتاج حضن",hen:"Whoever wrote this Arabic title needs a hug",
+  beats:["أمثلة لترجمات حرفية غلط (بنعيد كتابتها من غير اسم أي براند)","ليه دي بتقتل البحث بالعربي","نفس العنوان مكتوب صح، وبالكلمات اللي الناس بتدور بيها فعلاً"],
+  film:"شكل سكرين شوت، أو صوت فوق شاشة. لازم نكتب على الشاشة إنها أمثلة معاد كتابتها، ومن غير أسماء براندات.",
+  pics:"عنوان وصورة رئيسية بالعربي مكتوبين صح.",
+  cen:"Arabic shoppers search in Arabic.\n\nA machine-translated title doesn't just read badly. It doesn't get found.\n\nHere are the mistakes we see most, rewritten without brand names.",
+  car:"الناس بتدور بالعربي.\nالعنوان المترجم حرفياً مش بس شكله وحش، ده كمان مش بيظهر في البحث.\nدي أكتر الأخطاء اللي بنشوفها، من غير أسماء براندات."},
+ {t:"منتج واحد، ٣ منصات",f:"ريل · تسجيل شاشة",why:"البائعين محتارين بين أمازون ونون وتريندول. المقارنة بالصورة أسرع من أي مقال.",
+  hook:"نفس المنتج على أمازون ونون وتريندول. واحدة بس كسبت",hen:"Same product on Amazon, noon and Trendyol. Only one won.",
+  beats:["٠ لـ ٣ ث: ٣ شاشات موبايل جنب بعض","٣ لـ ١٥ ث: الصور، والعنوان، والتوصيل، والسعر على كل واحدة","١٥ لـ ٢٥ ث: إيه اللي خلى واحدة تكسب","آخر ثواني: إنت بتبيع على أنهي؟"],
+  film:"تسجيل شاشة بالموبايل لمنتج عميل موافق، وتقسيم الشاشة في CapCut.",
+  pics:"نفس الصورة الرئيسية بمقاسات كل منصة.",
+  cen:"Same product, same price, three marketplaces.\n\nOne listing won the click. It came down to two things you can see in three seconds.",
+  car:"نفس المنتج ونفس السعر على ٣ منصات.\nصفحة واحدة بس كسبت الضغطة، وده بسبب حاجتين تشوفهم في ٣ ثواني."}
+];
+const esc=s=>s;
+document.getElementById("ideas").innerHTML=ideas.map((d,i)=>`
+<article class="idea">
+ <header><span class="n">${String(i+1).padStart(2,"0")}</span><h3>${d.t}</h3><span class="tag">${d.f}</span></header>
+ <div class="ib">
+  <div class="full"><div class="k">الهوك</div><div class="hook">${d.hook}<span>${d.hen}</span></div></div>
+  <div><div class="k">ليه هتنجح</div><p>${d.why}</p></div>
+  <div><div class="k">السكريبت</div><ol class="beats">${d.beats.map(b=>`<li>${b}</li>`).join("")}</ol></div>
+  <div><div class="k">إزاي نصوّر</div><p>${d.film}</p></div>
+  <div><div class="k">نوع الصور</div><p>${d.pics}</p></div>
+  <div><div class="k">كابشن إنجليزي</div><div class="cap en">${d.cen}</div></div>
+  <div><div class="k">كابشن عربي</div><div class="cap">${d.car}</div></div>
+ </div>
+</article>`).join("");
+
+const types=[
+ ["الصورة الرئيسية","خلفية بيضا، المنتج مالي حوالي ٨٥٪ من الكادر، من غير كلام ولا لوجو زيادة.","#ffffff"],
+ ["إنفوجرافيك","٣ أو ٤ مميزات بأيقونات، بالعربي والإنجليزي. دي اللي المساعد الذكي والزبون بيقروها.","#DCE4EA"],
+ ["Lifestyle","المنتج في مطبخ أو بيت حقيقي في المنطقة. في السعودية خليكم في ستايلنج محتشم.","#C9B48A"],
+ ["مقارنة الحجم","المنتج في إيد أو جنب حاجة معروفة. أكبر سبب لمرتجعات \"مش زي الوصف\".","#2E3D45"],
+ ["إيه اللي في العلبة","كل القطع مفرودة ومتصورة من فوق.","#E9F6F8"],
+ ["مقارنة","منتجك قدام البديل العادي، من غير ما نذكر اسم منافس.","#2092A6"],
+ ["فيديو المنتج","من ١٥ لـ ٣٠ ثانية: المشكلة، وبعدين المنتج وهو بيستخدم، وبعدين النتيجة.","#07111D"],
+ ["سيت رمضان","فانوس وسفرة وتغليف هدايا، يتصور من ديسمبر علشان يبقى جاهز قبل منتصف يناير.","#F16241"]
+];
+document.getElementById("types").innerHTML=types.map(t=>`<div class="card"><span class="sw" style="background:${t[2]}"></span><h3>${t[0]}</h3><p>${t[1]}</p></div>`).join("");
+}
+</script>
